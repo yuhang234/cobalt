@@ -18,6 +18,7 @@
 
 package com.hanan_bhatti.cobalt.ui.screens.settings
 
+import android.os.PowerManager
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
@@ -71,6 +72,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.hanan_bhatti.cobalt.R
 import com.hanan_bhatti.cobalt.core.performance.BatterySaverBlurPolicy
+import com.hanan_bhatti.cobalt.core.performance.LiveDeviceTelemetry
 import com.hanan_bhatti.cobalt.core.performance.MotionTier
 import com.hanan_bhatti.cobalt.core.performance.PerformanceModePreference
 import com.hanan_bhatti.cobalt.core.performance.PerformanceTier
@@ -171,35 +173,36 @@ fun PerformanceSettingsScreen(
         ) {
             item(key = "perf_status_hero") {
                 val heroHeadline = when (profile.tier) {
-                    PerformanceTier.ULTRA -> "Running smoothly"
-                    PerformanceTier.BALANCED -> "Balanced for smoothness"
-                    PerformanceTier.LOW_POWER -> "Saving battery & heat"
-                    PerformanceTier.MINIMAL -> "Ultra Light active"
+                    PerformanceTier.ULTRA -> stringResource(R.string.settings_performance_hero_ultra)
+                    PerformanceTier.BALANCED -> stringResource(R.string.settings_performance_hero_balanced)
+                    PerformanceTier.LOW_POWER -> stringResource(R.string.settings_performance_hero_low_power)
+                    PerformanceTier.MINIMAL -> stringResource(R.string.settings_performance_hero_minimal)
                 }
                 val heroSubtitle = when (profile.tier) {
                     PerformanceTier.ULTRA -> if (supportsBlur) {
-                        "Full visual effects and smooth motion are active."
+                        stringResource(R.string.settings_performance_hero_ultra_blur_desc)
                     } else {
-                        "Clean solid surfaces and smooth motion are active."
+                        stringResource(R.string.settings_performance_hero_ultra_solid_desc)
                     }
                     else -> profile.activeReason
                 }
                 val visualsChip = when {
-                    !supportsBlur -> "Solid"
-                    !profile.blurAllowed -> "Solid"
-                    profile.allowLiquidGlass -> "Liquid Glass"
-                    else -> "Frosted"
+                    !supportsBlur -> stringResource(R.string.settings_performance_visual_solid)
+                    !profile.blurAllowed -> stringResource(R.string.settings_performance_visual_solid)
+                    profile.allowLiquidGlass -> stringResource(R.string.settings_performance_visual_liquid_glass)
+                    else -> stringResource(R.string.settings_performance_visual_frosted)
                 }
                 val motionChip = when (profile.motionTier) {
-                    MotionTier.FULL -> "Fluid"
-                    MotionTier.BALANCED -> "Balanced"
-                    MotionTier.REDUCED -> "Reduced"
-                    MotionTier.MINIMAL -> "Minimal"
+                    MotionTier.FULL -> stringResource(R.string.settings_performance_motion_fluid)
+                    MotionTier.BALANCED -> stringResource(R.string.settings_performance_motion_balanced)
+                    MotionTier.REDUCED -> stringResource(R.string.settings_performance_motion_reduced)
+                    MotionTier.MINIMAL -> stringResource(R.string.settings_performance_motion_minimal)
                 }
+                val thermalLabel = localizedThermalStatus(telemetry)
                 val deviceChip = if (telemetry.isPowerSaveMode) {
-                    "Battery Saver"
+                    stringResource(R.string.settings_performance_device_battery_saver)
                 } else {
-                    "${String.format(Locale.US, "%.0f", telemetry.batteryTempCelsius)}°C · ${telemetry.thermalStatusLabel()}"
+                    "${String.format(Locale.US, "%.0f", telemetry.batteryTempCelsius)}°C · $thermalLabel"
                 }
 
                 val badgeBg = when (profile.tier) {
@@ -263,9 +266,9 @@ fun PerformanceSettingsScreen(
                                 .horizontalScroll(rememberScrollState()),
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            StatusPillChip(label = "Visuals", value = visualsChip)
-                            StatusPillChip(label = "Motion", value = motionChip)
-                            StatusPillChip(label = "Device", value = deviceChip)
+                            StatusPillChip(label = stringResource(R.string.settings_performance_chip_visuals), value = visualsChip)
+                            StatusPillChip(label = stringResource(R.string.settings_performance_chip_motion), value = motionChip)
+                            StatusPillChip(label = stringResource(R.string.settings_performance_chip_device), value = deviceChip)
                         }
                     }
                 }
@@ -418,17 +421,34 @@ fun PerformanceSettingsScreen(
                             )
                             val headroomText = telemetry.thermalHeadroom?.let {
                                 String.format(Locale.US, "%.2f", it)
-                            } ?: "N/A"
+                            } ?: stringResource(R.string.settings_performance_diag_na)
+                            val chargingSuffix = stringResource(R.string.settings_performance_diag_charging)
+                            val powerSaveSuffix = stringResource(R.string.settings_performance_diag_battery_saver_on)
                             val batteryStateText = buildString {
                                 append("${telemetry.batteryPercent}%")
-                                if (telemetry.isCharging) append(" · Charging")
-                                if (telemetry.isPowerSaveMode) append(" · Battery Saver ON")
+                                if (telemetry.isCharging) append(" · $chargingSuffix")
+                                if (telemetry.isPowerSaveMode) append(" · $powerSaveSuffix")
                             }
                             val jankText = if (telemetry.recentSampledFrames > 0) {
-                                "${String.format(Locale.US, "%.1f", telemetry.jankRatePercent)}% (${telemetry.recentJankyFrames}/${telemetry.recentSampledFrames}, ${telemetry.severeJankCount} severe)"
+                                stringResource(
+                                    R.string.settings_performance_diag_frame_drops_value,
+                                    String.format(Locale.US, "%.1f", telemetry.jankRatePercent),
+                                    telemetry.recentJankyFrames,
+                                    telemetry.recentSampledFrames,
+                                    telemetry.severeJankCount
+                                )
                             } else {
-                                "Sampling..."
+                                stringResource(R.string.settings_performance_diag_sampling)
                             }
+                            val diagThermalLabel = localizedThermalStatus(telemetry)
+                            val diagTempText = String.format(Locale.US, "%.1f", telemetry.batteryTempCelsius)
+                            val blurStateText = stringResource(
+                                if (telemetry.crossWindowBlurEnabled) {
+                                    R.string.settings_performance_diag_allowed
+                                } else {
+                                    R.string.settings_performance_diag_blocked
+                                }
+                            )
 
                             Column(
                                 modifier = Modifier
@@ -437,28 +457,42 @@ fun PerformanceSettingsScreen(
                                 verticalArrangement = Arrangement.spacedBy(10.dp)
                             ) {
                                 DiagnosticMetricRow(
-                                    label = "Hardware",
-                                    value = "${hardware.hardwareTier.name} · ${hardware.totalRamMb} MB · ${hardware.cpuCores} cores"
+                                    label = stringResource(R.string.settings_performance_diag_hardware),
+                                    value = stringResource(
+                                        R.string.settings_performance_diag_hardware_value,
+                                        hardware.hardwareTier.name,
+                                        hardware.totalRamMb,
+                                        hardware.cpuCores
+                                    )
                                 )
                                 DiagnosticMetricRow(
-                                    label = "Display",
-                                    value = "${hardware.displayRefreshRateHz.toInt()} Hz · API ${hardware.sdkInt}"
+                                    label = stringResource(R.string.settings_performance_diag_display),
+                                    value = stringResource(
+                                        R.string.settings_performance_diag_display_value,
+                                        hardware.displayRefreshRateHz.toInt(),
+                                        hardware.sdkInt
+                                    )
                                 )
                                 DiagnosticMetricRow(
-                                    label = "Thermal",
-                                    value = "${telemetry.thermalStatusLabel()} · ${String.format(Locale.US, "%.1f", telemetry.batteryTempCelsius)}°C (Headroom $headroomText)"
+                                    label = stringResource(R.string.settings_performance_diag_thermal),
+                                    value = stringResource(
+                                        R.string.settings_performance_diag_thermal_value,
+                                        diagThermalLabel,
+                                        diagTempText,
+                                        headroomText
+                                    )
                                 )
                                 DiagnosticMetricRow(
-                                    label = "Battery",
+                                    label = stringResource(R.string.settings_performance_diag_battery),
                                     value = batteryStateText
                                 )
                                 DiagnosticMetricRow(
-                                    label = "Frame Drops",
+                                    label = stringResource(R.string.settings_performance_diag_frame_drops),
                                     value = jankText
                                 )
                                 DiagnosticMetricRow(
-                                    label = "OS Blur / Scale",
-                                    value = "${if (telemetry.crossWindowBlurEnabled) "Allowed" else "Blocked"} · ${String.format(Locale.US, "%.2fx", telemetry.systemAnimatorScale)}"
+                                    label = stringResource(R.string.settings_performance_diag_os_blur),
+                                    value = "$blurStateText · ${String.format(Locale.US, "%.2fx", telemetry.systemAnimatorScale)}"
                                 )
                                 Spacer(modifier = Modifier.height(2.dp))
                                 Row(
@@ -538,4 +572,20 @@ private fun DiagnosticMetricRow(
             modifier = Modifier.weight(1f, fill = false)
         )
     }
+}
+
+@Composable
+private fun localizedThermalStatus(telemetry: LiveDeviceTelemetry): String = when {
+    telemetry.thermalStatus < 0 -> stringResource(
+        R.string.settings_performance_thermal_sensor,
+        String.format(Locale.US, "%.1f", telemetry.batteryTempCelsius)
+    )
+    telemetry.thermalStatus == PowerManager.THERMAL_STATUS_NONE -> stringResource(R.string.settings_performance_thermal_normal)
+    telemetry.thermalStatus == PowerManager.THERMAL_STATUS_LIGHT -> stringResource(R.string.settings_performance_thermal_light)
+    telemetry.thermalStatus == PowerManager.THERMAL_STATUS_MODERATE -> stringResource(R.string.settings_performance_thermal_moderate)
+    telemetry.thermalStatus == PowerManager.THERMAL_STATUS_SEVERE -> stringResource(R.string.settings_performance_thermal_severe)
+    telemetry.thermalStatus == PowerManager.THERMAL_STATUS_CRITICAL -> stringResource(R.string.settings_performance_thermal_critical)
+    telemetry.thermalStatus == PowerManager.THERMAL_STATUS_EMERGENCY -> stringResource(R.string.settings_performance_thermal_emergency)
+    telemetry.thermalStatus >= PowerManager.THERMAL_STATUS_SHUTDOWN -> stringResource(R.string.settings_performance_thermal_shutdown)
+    else -> stringResource(R.string.settings_performance_thermal_unknown, telemetry.thermalStatus)
 }

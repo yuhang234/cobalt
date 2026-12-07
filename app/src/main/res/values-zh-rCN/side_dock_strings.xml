@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dock_action_ocr">识图</string>
+    <string name="dock_action_note">笔记</string>
+    <string name="dock_action_link">链接</string>
+    <string name="dock_action_hub">影音库</string>
+    <string name="dock_paste_link">粘贴链接…</string>
+    <string name="dock_write_note">写点笔记…</string>
+    <string name="dock_clear_input">清空输入</string>
+    <string name="dock_paste_clipboard">从剪贴板粘贴</string>
+    <string name="dock_save_link">保存链接</string>
+    <string name="dock_save_note">保存笔记</string>
+    <string name="dock_link_saved">已保存</string>
+    <string name="dock_link_child_saved">此网站下已有页面被保存</string>
+    <string name="dock_link_parent_saved">此网站已被保存</string>
+    <string name="dock_just_now">刚刚</string>
+    <string name="dock_transcript">语音转录</string>
+    <string name="dock_extracted_text">提取文本</string>
+    <string name="dock_visit_link">访问链接</string>
+    <string name="dock_copy_preview">复制预览</string>
+    <string name="dock_copy">复制</string>
+    <string name="dock_open_link">打开链接</string>
+    <string name="dock_open_hub">在影音中心打开</string>
+    <string name="dock_share">分享</string>
+    <string name="dock_open_cobalt">在 Cobalt 中打开</string>
+    <string name="dock_movie">电影</string>
+    <string name="dock_tv">剧集</string>
+    <string name="dock_minutes_ago">%1$d 分钟前</string>
+    <string name="dock_hours_ago">%1$d 小时前</string>
+    <string name="dock_days_ago">%1$d 天前</string>
+    <string name="dock_paste_value">粘贴 %1$s</string>
+    <string name="dock_media_type_year">%1$s • %2$s</string>
+    <string name="dock_clip_note_preview">笔记预览</string>
+    <string name="dock_clip_content">已复制内容</string>
+    <string name="dock_more_lines_hint">还有更多行 · 在 Cobalt 中打开</string>
+    <string name="dock_open_short">打开</string>
+    <string name="dock_play_video">在 Cobalt 中打开视频</string>
+</resources>

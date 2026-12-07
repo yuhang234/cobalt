@@ -896,42 +896,55 @@ private fun BlurInteractiveViewport(
     val cardBg = MaterialTheme.colorScheme.surfaceContainer
     val outlineColor = MaterialTheme.colorScheme.outlineVariant
 
-    val cards = remember {
+    val linkTitle = stringResource(R.string.settings_blur_sample_link_title)
+    val linkTag = stringResource(R.string.settings_blur_sample_link_tag)
+    val mediaTitle = stringResource(R.string.settings_blur_sample_media_title)
+    val mediaSubtitle = stringResource(R.string.settings_blur_sample_media_subtitle)
+    val mediaTag = stringResource(R.string.settings_blur_sample_media_tag)
+    val codeTag = stringResource(R.string.settings_blur_sample_code_tag)
+    val imageTitle = stringResource(R.string.settings_blur_sample_image_title)
+    val imageSubtitle = stringResource(R.string.settings_blur_sample_image_subtitle)
+    val imageTag = stringResource(R.string.settings_blur_sample_image_tag)
+    val noteTitle = stringResource(R.string.settings_blur_sample_note_title)
+    val noteSubtitle = stringResource(R.string.settings_blur_sample_note_subtitle)
+    val noteTag = stringResource(R.string.settings_blur_sample_note_tag)
+
+    val cards = remember(linkTitle, linkTag, mediaTitle, mediaSubtitle, mediaTag, codeTag, imageTitle, imageSubtitle, imageTag, noteTitle, noteSubtitle, noteTag) {
         listOf(
             BlurPreviewSampleCard(
                 iconRes = R.drawable.ic_custom_link,
                 accent = CategoryLink,
-                title = "Design Systems & Glass",
+                title = linkTitle,
                 subtitle = "https://cobalt.notes/blur-spec",
-                tag = "LINK"
+                tag = linkTag
             ),
             BlurPreviewSampleCard(
                 iconRes = R.drawable.ic_custom_movie,
                 accent = CategoryMedia,
-                title = "Atmospheric Cinema",
-                subtitle = "4K HDR · Watchlist Collection",
-                tag = "MEDIA"
+                title = mediaTitle,
+                subtitle = mediaSubtitle,
+                tag = mediaTag
             ),
             BlurPreviewSampleCard(
                 iconRes = R.drawable.ic_custom_code,
                 accent = CategoryCode,
                 title = "RenderPipeline.kt",
                 subtitle = "HazeInputScale.Fixed(0.25f)",
-                tag = "CODE"
+                tag = codeTag
             ),
             BlurPreviewSampleCard(
                 iconRes = R.drawable.ic_custom_image,
                 accent = CategoryImage,
-                title = "Wallpaper References",
-                subtitle = "Chromatic gradients & grain",
-                tag = "IMAGE"
+                title = imageTitle,
+                subtitle = imageSubtitle,
+                tag = imageTag
             ),
             BlurPreviewSampleCard(
                 iconRes = R.drawable.ic_custom_text,
                 accent = CategoryText,
-                title = "Typography Notes",
-                subtitle = "Optical contrast & hierarchy",
-                tag = "NOTE"
+                title = noteTitle,
+                subtitle = noteSubtitle,
+                tag = noteTag
             )
         )
     }

@@ -553,7 +553,9 @@ fun MediaDetailSection(
                             painter = painterResource(
                                 id = if (isTrailerMuted) R.drawable.ic_custom_volume_muted else R.drawable.ic_custom_volume_on
                             ),
-                            contentDescription = if (isTrailerMuted) "Unmute trailer" else "Mute trailer",
+                            contentDescription = stringResource(
+                                if (isTrailerMuted) R.string.playback_unmute else R.string.playback_mute
+                            ),
                             modifier = Modifier.size(18.dp)
                         )
                     }

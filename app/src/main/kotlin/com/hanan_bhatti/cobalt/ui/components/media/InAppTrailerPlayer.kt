@@ -90,7 +90,7 @@ fun InAppTrailerPlayer(trailerUrl: String, modifier: Modifier = Modifier) {
                         Box(contentAlignment = Alignment.Center) {
                             Icon(
                                 painter = painterResource(R.drawable.ic_custom_fullscreen),
-                                contentDescription = "Fullscreen trailer",
+                                contentDescription = stringResource(R.string.in_app_trailer_player_a11y_fullscreen),
                                 modifier = Modifier.size(18.dp)
                             )
                         }
@@ -245,7 +245,7 @@ private fun EmbeddedYouTubePlayer(
                     IconButton(onClick = onFullscreen) {
                         Icon(
                             painter = painterResource(R.drawable.ic_custom_fullscreen),
-                            contentDescription = "Fullscreen trailer",
+                            contentDescription = stringResource(R.string.in_app_trailer_player_a11y_fullscreen),
                             modifier = Modifier.size(20.dp)
                         )
                     }

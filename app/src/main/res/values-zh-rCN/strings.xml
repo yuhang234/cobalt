@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cobalt</string>
+    <string name="capture_saving">正在保存…</string>
+    <string name="capture_save_changes">保存更改</string>
+    <string name="capture_save">保存</string>
+    <string name="shortcut_smart_selection_short">智能识别</string>
+    <string name="shortcut_smart_selection_long">智能屏幕选区识别</string>
+    <string name="shortcut_quick_note_short">快速笔记</string>
+    <string name="shortcut_quick_note_long">创建快速笔记</string>
+
+    <!-- Text & Fonts Preview Strings -->
+    <string name="text_fonts_title">文本与字体</string>
+    <string name="text_fonts_subtitle">排版、本地字体、字号与实时预览</string>
+    <string name="preview_heading">排版效果展示</string>
+    <string name="preview_paragraph_prefix">Cobalt 可呈现清晰的笔记排版，支持</string>
+    <string name="preview_paragraph_bold">粗体强调</string>
+    <string name="preview_paragraph_middle">、</string>
+    <string name="preview_paragraph_italic">流畅斜体</string>
+    <string name="preview_paragraph_strike">过时想法</string>
+    <string name="preview_paragraph_and">以及</string>
+    <string name="preview_paragraph_link">交互式链接</string>
+    <string name="preview_inline_code">LocalCobaltTypography.current</string>
+    <string name="preview_checklist">检查本地排版度量参数</string>
+    <string name="preview_quote">设计不只是外观和质感，设计更是它如何运作。</string>
+    <string name="preview_code_block">fun calculateMetrics(size: Int) = size * 1.5f</string>
+    <string name="preview_rtl_urdu">یہ ایک اردو جملہ ہے تاکہ متبادل خطاطی کی تصدیق کی جا سکے۔</string>
+
+    <string name="reset_typography_confirm_title">重置排版设置？</string>
+    <string name="reset_typography_confirm_message">这将恢复默认的字体、字号、字重、行高和间距。</string>
+    <string name="reset_typography_confirm_action">重置</string>
+    <string name="common_cancel">取消</string>
+    <string name="reset_typography_undo_action">撤销</string>
+    <string name="reset_typography_snackbar">排版设置已恢复默认</string>
+
+    <!-- Title resolution and fallbacks (Issue #21) -->
+    <string name="title_untitled_image">未命名图片</string>
+    <string name="title_untitled_video">未命名视频</string>
+    <string name="title_untitled_audio">未命名音频</string>
+    <string name="title_untitled_voice_memo">未命名语音备忘录</string>
+    <string name="title_untitled_file">未命名文件</string>
+    <string name="title_untitled_screenshot">未命名截图</string>
+    <string name="title_untitled_note">未命名笔记</string>
+    <string name="title_untitled_link">未命名链接</string>
+    <string name="title_untitled_item">未命名项目</string>
+    <string name="title_voice_memo_timestamp">语音备忘录，%s</string>
+    <string name="title_photo_timestamp">照片，%s</string>
+
+    <!-- Web Companion -->
+    <string name="web_companion_title">网页伴侣</string>
+    <string name="web_companion_subtitle">通过局域网 Wi-Fi 在电脑上访问笔记</string>
+    <string name="settings_import_export">导入与导出</string>
+    <string name="settings_import_export_summary">浏览器书签与 Markdown 笔记</string>
+    <string name="settings_backup_restore">备份与恢复</string>
+    <string name="settings_backup_restore_summary">为您的资料库创建加密副本</string>
+    <string name="widget_finish_recovery">打开 Cobalt 以完成笔记恢复。</string>
+    <string name="capture_destination_info">关于保存位置</string>
+    <string name="capture_destination_category">分类：%1$s。您也可以选择文件夹。</string>
+    <string name="capture_destination_folders">分类：%1$s。文件夹：%2$s。保存前可更改文件夹。</string>
+    <string name="common_close">关闭</string>
+    <string name="common_back">返回</string>
+    <string name="common_done">完成</string>
+</resources>

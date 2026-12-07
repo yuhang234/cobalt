@@ -1,0 +1,1504 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- OcrCaptureActivity -->
+    <string name="ocr_capture_activity_a11y_exit_ocr_capture">退出 OCR 识图</string>
+    <string name="ocr_capture_activity_select_again">重新框选</string>
+    <string name="ocr_capture_activity_a11y_copy_url">复制网址</string>
+    <string name="ocr_capture_activity_note_title">笔记标题</string>
+    <string name="ocr_capture_activity_select_folders_tags">选择文件夹 / 标签</string>
+    <string name="ocr_capture_activity_new_folder">新建文件夹</string>
+    <string name="ocr_capture_activity_save_formatted_note_to_cobalt">将排版笔记保存到 Cobalt</string>
+    <string name="ocr_capture_activity_reading_selection">正在识别选区…</string>
+
+    <!-- QuickShareActivity -->
+    <string name="quick_share_activity_review_shared_content">预览分享内容</string>
+    <string name="quick_share_activity_share_up_to_100_items_at_once_nothing_was_saved">单次最多分享 100 个项目，未保存任何内容。</string>
+    <string name="quick_share_activity_try_again">重试</string>
+    <string name="quick_share_activity_preparing_a_preview_save_it_when_you_re_ready">正在准备预览，准备好后即可保存。</string>
+
+    <!-- AudioPlayerComponent -->
+    <string name="audio_player_component_transcribing">正在转录…</string>
+    <string name="audio_player_component_retry_transcript">重新转录</string>
+    <string name="audio_player_component_re_record">重新录制</string>
+
+    <!-- AudioRecorderComponent -->
+    <string name="audio_recorder_component_a11y_cancel_recording">取消录音</string>
+
+    <!-- ClearDisposableStorageBottomSheet -->
+    <string name="clear_disposable_storage_bottom_sheet_reviewed_older_versions_and_temporary_preview_cache">已检查的早期版本与临时预览缓存。</string>
+    <string name="clear_disposable_storage_bottom_sheet_saved_undo_redo_history_will_reset_removed_versions_can">已保存的撤销/重做记录将被重置，被移除的版本无法恢复。</string>
+    <string name="clear_disposable_storage_bottom_sheet_current_notes_saved_media_folders_settings_unsaved_draf">当前笔记、已保存媒体、文件夹、设置、未保存草稿、活动编辑与恢复文件。</string>
+    <string name="clear_disposable_storage_bottom_sheet_hold_for_five_seconds_to_clear_release_early_to_cancel">长按五秒以清除，提前松手即可取消。</string>
+    <string name="clear_disposable_cache_item">预览与导出缓存</string>
+    <string name="clear_disposable_history_item">所有早期笔记版本</string>
+    <string name="clear_disposable_history_item_sub">不可撤销</string>
+    <string name="clear_disposable_undo_item">笔记内撤销与重做历史</string>
+    <string name="clear_disposable_undo_item_sub">重置编辑历史</string>
+    <string name="clear_disposable_kept_notes">笔记、媒体与文件夹</string>
+    <string name="clear_disposable_kept_trash">回收站项目与设置</string>
+    <string name="clear_disposable_kept_drafts">未保存的草稿</string>
+
+    <!-- CobaltSelectionMenus -->
+    <string name="cobalt_selection_menus_insert_table">插入表格</string>
+    <string name="cobalt_selection_menus_choose_the_number_of_body_rows_and_columns_you_can_add">选择正文行数和列数，之后还可随时增删。</string>
+    <string name="cobalt_selection_menus_insert">插入</string>
+    <string name="cobalt_selection_menus_table_unchanged">表格未更改</string>
+    <string name="cobalt_selection_menus_ok">确定</string>
+
+    <!-- CollapsibleCommonTopBar -->
+
+    <!-- DeleteUndoHost -->
+    <string name="delete_undo_host_undo">撤销</string>
+
+    <!-- ExpressiveCrashReportDialog -->
+    <string name="expressive_crash_report_dialog_app_crash_detected">检测到应用崩溃</string>
+    <string name="expressive_crash_report_dialog_help_us_fix_this_bug">帮助我们修复此问题</string>
+    <string name="expressive_crash_report_dialog_cobalt_encountered_an_unexpected_error_on_its_previous">Cobalt 在上次运行时遇到了意外错误。您可以将堆栈跟踪直接通过邮件发送给开发者，以便在下一版本中修复。</string>
+    <string name="expressive_crash_report_dialog_send_report_email">通过邮件发送报告</string>
+    <string name="expressive_crash_report_dialog_copy">复制</string>
+    <string name="expressive_crash_report_dialog_dismiss">忽略</string>
+
+    <!-- ExpressiveSettingsComponents -->
+    <string name="expressive_settings_components_a11y_more_information">更多信息</string>
+    <string name="expressive_settings_components_got_it">知道了</string>
+    <string name="expressive_settings_components_a11y_selected">已选中</string>
+    <string name="expressive_settings_components_a11y_refresh_models">刷新模型</string>
+    <string name="expressive_settings_components_refresh">刷新</string>
+    <string name="expressive_settings_components_search_gemini_models">搜索 Gemini 模型…</string>
+    <string name="expressive_settings_components_a11y_search">搜索</string>
+    <string name="expressive_settings_components_a11y_clear_search">清除搜索</string>
+    <string name="expressive_settings_components_floating_scrollbar">悬浮滚动条</string>
+    <string name="expressive_settings_components_tactile_glassmorphic_pill_for_rapid_drag_scrubbing_and">具备触感与玻璃拟态的胶囊滑块，用于快速拖拽定位与跳转</string>
+    <string name="expressive_settings_components_configure_fast_scroll_pill_appearance_and_destinations">配置快速滚动条的外观与显示页面</string>
+    <string name="expressive_settings_components_active_destinations">生效页面</string>
+    <string name="expressive_settings_components_floating_scrollbar_is_never_displayed_in_settings_to_ke">设置页面中不会显示悬浮滚动条，以保持偏好配置界面的整洁与专注。</string>
+
+    <!-- FloatingScrollPill -->
+    <string name="floating_scroll_pill_a11y_scroll_to_top">滚动到顶部</string>
+    <string name="floating_scroll_pill_a11y_scroll_to_bottom">滚动到底部</string>
+
+    <!-- FolderBottomSheet -->
+    <string name="folder_bottom_sheet_folder_name">文件夹名称</string>
+    <string name="folder_bottom_sheet_pin_to_home">置顶到列表顶部</string>
+    <string name="folder_bottom_sheet_color">颜色</string>
+    <string name="folder_bottom_sheet_a11y_selected">已选中</string>
+    <string name="folder_bottom_sheet_icon">图标</string>
+    <string name="folder_bottom_sheet_delete">删除</string>
+
+    <!-- FolderSearchField -->
+    <string name="folder_search_field_search_folders">搜索文件夹…</string>
+
+    <!-- GlobalExpandingFab -->
+    <string name="global_expanding_fab_movie_anime">电影 / 动漫</string>
+    <string name="global_expanding_fab_a11y_movie_anime">电影 / 动漫</string>
+    <string name="global_expanding_fab_import">导入</string>
+    <string name="global_expanding_fab_a11y_import_bookmarks_or_notes">导入书签或笔记</string>
+    <string name="global_expanding_fab_quick_note">快速笔记</string>
+    <string name="global_expanding_fab_a11y_quick_note">快速笔记</string>
+    <string name="global_expanding_fab_voice_memo">语音备忘录</string>
+    <string name="global_expanding_fab_a11y_voice_memo">语音备忘录</string>
+    <string name="global_expanding_fab_new_folder">新建文件夹</string>
+    <string name="global_expanding_fab_a11y_new_folder">新建文件夹</string>
+    <string name="global_expanding_fab_new_item">新建项目</string>
+    <string name="global_expanding_fab_a11y_new_item">新建项目</string>
+    <string name="global_expanding_fab_a11y_add_options">添加选项</string>
+    <string name="global_expanding_fab_save">保存</string>
+    <string name="global_expanding_fab_title">标题</string>
+    <string name="global_expanding_fab_retry_loading_draft">重试加载草稿</string>
+    <string name="global_expanding_fab_start_typing_thoughts_in_markdown">使用 Markdown 记录您的想法…</string>
+    <string name="global_expanding_fab_nothing_to_preview_yet_start_typing_in_edit_mode">暂无可预览内容，请在编辑模式下开始输入！</string>
+
+    <!-- HomeFilterBottomSheet -->
+    <string name="home_filter_bottom_sheet_filter_sort">筛选与排序</string>
+    <string name="home_filter_bottom_sheet_organization_archive">整理与归档</string>
+    <string name="home_filter_bottom_sheet_reset">重置</string>
+
+    <!-- HowToCaptureBottomSheet -->
+    <string name="how_to_capture_bottom_sheet_a11y_cobalt">Cobalt</string>
+    <string name="how_to_capture_bottom_sheet_keep_it_with_cobalt">用 Cobalt 留存一切</string>
+    <string name="how_to_capture_bottom_sheet_save_something_from_any_app_in_two_taps">只需两步，即可从任意应用快速保存内容。</string>
+    <string name="how_to_capture_bottom_sheet_got_it">知道了</string>
+    <string name="how_to_capture_bottom_sheet_create_a_note_instead">改为新建笔记</string>
+
+    <!-- InAppTrailerPlayer -->
+    <string name="in_app_trailer_player_this_provider_doesn_t_offer_an_in_app_trailer">该数据源未提供应用内预告片。</string>
+    <string name="in_app_trailer_player_the_android_video_player_is_unavailable">Android 视频播放器组件不可用。</string>
+    <string name="in_app_trailer_player_loading_trailer">正在加载预告片…</string>
+    <string name="in_app_trailer_player_retry_trailer">重试加载预告片</string>
+    <string name="in_app_trailer_player_open_on_provider">在来源网站打开</string>
+
+    <!-- InlineNewFolderCreator -->
+    <string name="inline_new_folder_creator_icon">图标</string>
+    <string name="inline_new_folder_creator_folder_name">文件夹名称…</string>
+    <string name="inline_new_folder_creator_add">添加</string>
+
+    <!-- KnowledgeHeatmap -->
+    <string name="knowledge_heatmap_tap_any_day_to_view_activity">轻触任意一天查看当天记录</string>
+
+    <!-- MarkdownRenderer -->
+    <string name="markdown_renderer_this_markdown_needs_large_note_mode_open_the_note_to_re">此 Markdown 需使用大型笔记模式查看，请打开笔记阅读或导出完整正文。</string>
+
+    <!-- MediaHubFilterBottomSheet -->
+    <string name="media_hub_filter_bottom_sheet_media_hub_filters">影音中心筛选</string>
+    <string name="media_hub_filter_bottom_sheet_movies_tv_anime_manga">电影、剧集、动漫与漫画</string>
+    <string name="media_hub_filter_bottom_sheet_reset">重置</string>
+
+    <!-- MediaMoreInfoContent -->
+    <string name="media_more_info_content_additional_information">更多信息</string>
+    <string name="media_more_info_content_myanimelist_rating">MyAnimeList 评分</string>
+    <string name="media_more_info_content_ratings">评分</string>
+    <string name="media_more_info_content_trakt_rating_distribution">Trakt 评分分布</string>
+    <string name="media_more_info_content_quality_across_seasons">分季评分趋势</string>
+    <string name="media_more_info_content_community">社区热度</string>
+    <string name="media_more_info_content_created_by">主创人员</string>
+    <string name="media_more_info_content_production">制作发行</string>
+    <string name="media_more_info_content_more_on_the_web">更多网页链接</string>
+
+    <!-- MediaSearchBottomSheet -->
+    <string name="media_search_bottom_sheet_search_movies_tv_anime">搜索电影、剧集与动漫</string>
+    <string name="media_search_bottom_sheet_search_title">搜索作品标题…</string>
+    <string name="media_search_bottom_sheet_a11y_clear">清除</string>
+    <string name="media_search_bottom_sheet_saved">已保存</string>
+    <string name="media_search_bottom_sheet_a11y_select_status">选择状态</string>
+
+    <!-- MoveToFolderDialog -->
+    <string name="move_to_folder_dialog_suggested">推荐</string>
+    <string name="move_to_folder_dialog_create_new_folder">新建文件夹</string>
+
+    <!-- NoteActionsBottomSheet -->
+    <string name="note_actions_bottom_sheet_note_actions">笔记操作</string>
+    <string name="note_actions_bottom_sheet_note_outline">笔记大纲</string>
+    <string name="note_actions_bottom_sheet_no_headings_found">未找到标题</string>
+    <string name="note_actions_bottom_sheet_add_markdown_headings_like_heading_or_subheading_to_see">添加诸如 \'# 标题\' 或 \'## 副标题\' 的 Markdown 标题，即可在此查看大纲。</string>
+    <string name="note_actions_bottom_sheet_find_in_note">在笔记中查找…</string>
+    <string name="note_actions_bottom_sheet_a11y_previous_match">上一个匹配</string>
+    <string name="note_actions_bottom_sheet_a11y_next_match">下一个匹配</string>
+    <string name="note_actions_bottom_sheet_a11y_close_search">关闭查找</string>
+
+    <!-- ReleaseApkActions -->
+    <string name="release_apk_actions_download_unavailable">暂无可用下载</string>
+    <string name="release_apk_actions_view_github_release">查看 GitHub Release</string>
+
+    <!-- ReleaseNotesBottomSheet -->
+    <string name="release_notes_bottom_sheet_what_s_new_in_cobalt">Cobalt 更新亮点</string>
+    <string name="release_notes_bottom_sheet_no_detailed_release_notes_found_for_this_version">未找到此版本的详细发布说明。</string>
+    <string name="release_notes_bottom_sheet_view_full_changelog_version_history">查看完整更新日志与版本历史</string>
+
+    <!-- ScreeningSettingsComponents -->
+    <string name="screening_settings_components_recommend">推荐范围</string>
+    <string name="screening_settings_components_choose_the_titles_this_card_can_suggest">选择此卡片可推荐的作品类别。</string>
+    <string name="screening_settings_components_title_types">作品类型</string>
+    <string name="screening_settings_components_one_choice_per_card_only_your_saved_titles_are_included">每张卡片限选一项，仅从您已保存的作品中推荐。</string>
+    <string name="screening_settings_components_what_do_you_think">你觉得这部怎么样？</string>
+
+    <!-- StorageUsageCard -->
+    <string name="storage_usage_card_on_this_device">本设备存储</string>
+    <string name="storage_usage_card_storage_used_by_cobalt_including_notes_media_and_retain">Cobalt 在此设备上占用的存储空间，包括笔记、媒体及保留的历史数据。</string>
+    <string name="storage_usage_free_up">释放 %1$s</string>
+    <string name="storage_usage_all_clean">非常整洁</string>
+
+    <!-- SurveyBottomSheet -->
+    <string name="survey_bottom_sheet_make_cobalt_better">让 Cobalt 变得更好</string>
+    <string name="survey_bottom_sheet_a_few_taps_your_honest_take">轻点几下，分享您的真实看法。</string>
+    <string name="survey_bottom_sheet_a_small_annoyance_a_bug_or_an_idea">一个小困扰、遇到的 Bug，或是一个好点子…</string>
+    <string name="survey_bottom_sheet_your_email_app_handles_sending_the_response_includes_ap">将通过您的邮件应用发送。回复内容包含应用、设备型号与 Android 版本信息。</string>
+    <string name="survey_bottom_sheet_all_questions_are_optional_nothing_is_selected_for_you">所有问题均为选填，系统不会替您预选任何选项。</string>
+    <string name="survey_bottom_sheet_clear">清空</string>
+
+    <!-- TextImportAction -->
+    <string name="text_import_action_import_all_text_as_notes_of_up_to_50_mb_each_your_sourc">将所有文本拆分为每篇不超过 50 MB 的笔记并导入？您的源文件保持不变。</string>
+    <string name="text_import_action_not_now">暂不</string>
+    <string name="text_import_action_split_now">立即拆分</string>
+    <string name="text_import_action_split_into_notes">拆分为多篇笔记</string>
+    <string name="text_import_action_cancel_import">取消导入</string>
+    <string name="text_import_action_open_note">打开笔记</string>
+    <string name="text_import_action_try_again">重试</string>
+
+    <!-- TraktMediaControls -->
+    <string name="trakt_media_controls_your_rating">您的评分</string>
+    <string name="trakt_media_controls_seasons_episodes">分季与剧集</string>
+    <string name="trakt_media_controls_watch_progress">观看进度</string>
+    <string name="trakt_media_controls_saved_playback_position_from_trakt">来自 Trakt 的已保存播放进度</string>
+    <string name="trakt_media_controls_no_seasons_available">暂无分季信息</string>
+    <string name="trakt_media_controls_refresh">刷新</string>
+    <string name="trakt_media_controls_no_episode_information_is_available_yet">暂无剧集详细信息。</string>
+
+    <!-- UnavailableMediaPlaceholder -->
+    <string name="unavailable_media_placeholder_a11y_media_unavailable">媒体不可用</string>
+
+    <!-- UpdateAvailableBottomSheet -->
+    <string name="update_available_bottom_sheet_new_update_available">发现新版本</string>
+    <string name="update_available_bottom_sheet_view_full_changelog">查看完整更新日志</string>
+    <string name="update_available_bottom_sheet_remind_me_later">稍后提醒</string>
+
+    <!-- VideoPlayer -->
+    <string name="video_player_a11y_playback_error">播放出错</string>
+    <string name="video_player_unable_to_play_video">无法播放视频</string>
+    <string name="video_player_a11y_retry">重试</string>
+    <string name="video_player_retry">重试</string>
+
+    <!-- ImageShareBottomSheet -->
+    <string name="image_share_bottom_sheet_a11y_copied">已复制</string>
+
+    <!-- ImageShareCard -->
+    <string name="image_share_card_image_unavailable">图片不可用</string>
+    <string name="image_share_card_a11y_cobalt">Cobalt</string>
+
+    <!-- LinkShareBottomSheet -->
+    <string name="link_share_bottom_sheet_a11y_copied">已复制</string>
+
+    <!-- LinkShareCard -->
+    <string name="link_share_card_a11y_cobalt">Cobalt</string>
+
+    <!-- MovieShareBottomSheet -->
+    <string name="movie_share_bottom_sheet_a11y_copied">已复制</string>
+
+    <!-- MovieShareCard -->
+    <string name="movie_share_card_a11y_cobalt">Cobalt</string>
+
+    <!-- NoteShareBottomSheet -->
+    <string name="note_share_bottom_sheet_a11y_copied">已复制</string>
+
+    <!-- NoteShareCard -->
+    <string name="note_share_card_a11y_cobalt">Cobalt</string>
+
+    <!-- ShareControlToolbar -->
+    <string name="share_control_toolbar_a11y_shuffle_tagline">随机切换标语</string>
+
+    <!-- SideDockContent -->
+    <string name="side_dock_content_cobalt_sidedock">Cobalt 侧边栏</string>
+    <string name="side_dock_content_recents">最近保存</string>
+    <string name="side_dock_content_no_recent_items_yet">暂无最近项目</string>
+    <string name="side_dock_content_preview_open_cobalt_for_the_complete_note">预览 · 打开 Cobalt 查看完整笔记</string>
+    <string name="side_dock_content_retry">重试</string>
+    <string name="side_dock_content_media_hub">影音中心</string>
+    <string name="side_dock_content_a11y_open_full_media_hub">打开完整影音中心</string>
+    <string name="side_dock_content_a11y_search">搜索</string>
+    <string name="side_dock_content_search_movies_tv_shows_anime">搜索电影、剧集、动漫…</string>
+    <string name="side_dock_content_a11y_clear">清除</string>
+    <string name="side_dock_content_type_a_title_to_search">输入片名开始搜索…</string>
+    <string name="side_dock_content_no_results_found">未找到匹配结果</string>
+
+    <!-- AboutScreen -->
+    <string name="about_screen_about_cobalt">关于 Cobalt</string>
+    <string name="about_screen_universal_local_archive">通用本地知识库</string>
+    <string name="about_screen_a11y_github_repository">GitHub 仓库</string>
+    <string name="about_screen_cobalt">Cobalt</string>
+    <string name="about_screen_a_universal_capture_tool_and_private_knowledge_archive">一款通用内容捕获工具与私密个人知识归档。</string>
+    <string name="about_screen_agpl_3_0">AGPL-3.0</string>
+    <string name="about_screen_zero_trackers">零追踪器</string>
+    <string name="about_screen_made_with_love_for_personal_knowledge_freedom">用热爱打造，献给个人知识自由！</string>
+    <string name="about_screen_why_cobalt_was_built">开发 Cobalt 的初衷</string>
+    <string name="about_screen_crafted_by_hanan_bhatti">由 Hanan Bhatti 匠心打造</string>
+    <string name="about_screen_cobalt_uses_trakt_and_the_tmdb_api_for_metadata_but_is">Cobalt 使用 Trakt 与 TMDB API 获取元数据，但未获 Trakt 或 TMDB 的认证或背书。</string>
+    <string name="about_screen_built_with_jetpack_compose_cobalt_2026">基于 Jetpack Compose 构建 · Cobalt 2026</string>
+
+    <!-- AdaptiveRemindersSettingsScreen -->
+    <string name="adaptive_reminders_settings_screen_not_opened_for">未打开时长阈值</string>
+    <string name="adaptive_reminders_settings_screen_choose_how_long_an_item_stays_unopened_before_it_can_be">选择项目在多久未打开后，才会被列入回顾推荐。</string>
+    <string name="adaptive_reminders_settings_screen_press_and_hold_for_five_seconds_release_to_cancel">长按五秒确认重置，松手即可取消。</string>
+
+    <!-- AiAdvancedSettingsScreen -->
+    <string name="ai_advanced_settings_screen_include_in_captures">识别精细度</string>
+    <string name="ai_advanced_settings_screen_additional_instructions">附加提示词指令</string>
+    <string name="ai_advanced_settings_screen_save_instructions">保存指令</string>
+    <string name="ai_advanced_settings_screen_use_default">使用默认</string>
+    <string name="ai_advanced_settings_screen_undo">撤销</string>
+    <string name="ai_advanced_settings_screen_image_capture_only">仅适用于图像识别</string>
+    <string name="ai_advanced_settings_screen_applies_to_full_images_and_selected_regions_cobalt_keep">适用于全图及框选区域。Cobalt 会自动保留标题、正文与链接的结构格式，不影响语音转录。</string>
+
+    <!-- AiModelsSettingsScreen -->
+    <string name="ai_models_settings_screen_paste_api_key">粘贴 API 密钥</string>
+    <string name="ai_models_settings_screen_settings_saved">设置已保存</string>
+    <string name="ai_models_settings_screen_save">保存</string>
+    <string name="ai_models_settings_screen_search_models">搜索模型…</string>
+    <string name="ai_models_settings_screen_a11y_search">搜索</string>
+    <string name="ai_models_settings_screen_a11y_clear_search">清除搜索</string>
+    <string name="ai_models_settings_screen_a11y_refresh_model_list">刷新模型列表</string>
+    <string name="ai_models_settings_screen_change_provider">更换服务商</string>
+    <string name="ai_models_settings_screen_choose_another_provider_for_voice_notes_cobalt_does_not">语音备忘录请选择其他服务商，Cobalt 暂不支持在此服务商上传音频。</string>
+    <string name="ai_models_settings_screen_apply">应用</string>
+
+    <!-- AiUsageSettingsScreen -->
+    <string name="ai_usage_settings_screen_tokens">Token 消耗</string>
+    <string name="ai_usage_settings_screen_responses">响应次数</string>
+    <string name="ai_usage_settings_screen_unavailable">不可用</string>
+    <string name="ai_usage_settings_screen_shows_retained_activity_from_up_to_200_recent_provider">展示最近最多 200 次服务商响应的记录。缺失统计不会进行估算。即使捕获校验失败，请求也可能消耗 Token。此数据并非账单总额。</string>
+
+    <!-- AppearancePreview -->
+    <string name="appearance_preview_cobalt">Cobalt</string>
+
+    <!-- AppearanceSettingsScreen -->
+    <string name="appearance_settings_screen_live_preview">实时预览</string>
+    <string name="appearance_settings_screen_a11y_grid_preview">网格视图预览</string>
+    <string name="appearance_settings_screen_a11y_list_preview">列表视图预览</string>
+
+    <!-- ArchiveCards -->
+    <string name="archive_cards_a11y_selected">已选中</string>
+    <string name="archive_cards_a11y_open_in_browser">在浏览器中打开</string>
+    <string name="archive_cards_a11y_video">视频</string>
+    <string name="archive_cards_video_media">视频媒体</string>
+    <string name="archive_cards_a11y_audio">音频</string>
+    <string name="archive_cards_audio_recording">语音录音</string>
+    <string name="archive_cards_open_link">打开链接</string>
+    <string name="archive_cards_move_to_folder">移动到文件夹</string>
+    <string name="archive_cards_delete">删除</string>
+
+    <!-- BackgroundActivitySettingsScreen -->
+    <string name="background_activity_settings_screen_open_app_settings">打开应用设置</string>
+    <string name="background_activity_settings_screen_each_feature_follows_its_own_settings">各项功能仍分别遵循其独立开关设置。</string>
+
+    <!-- BackupSettingsScreen -->
+    <string name="backup_settings_screen_save_recovery_key">保存恢复密钥</string>
+    <string name="backup_settings_screen_last_8_characters">最后 8 位字符</string>
+    <string name="backup_settings_screen_location_details">位置详情</string>
+    <string name="backup_settings_screen_backup_size">备份大小</string>
+    <string name="backup_settings_screen_last_complete_backup">上次完整备份</string>
+    <string name="backup_settings_screen_recent_recovery_copies">近期恢复副本</string>
+    <string name="backup_settings_screen_last_attempt">上次尝试</string>
+    <string name="backup_settings_screen_view_items_needing_attention">查看需要注意的项目</string>
+    <string name="backup_settings_screen_disconnect_location">断开此保存位置</string>
+    <string name="backup_settings_screen_find_an_item">查找项目</string>
+    <string name="backup_settings_screen_saved_content">已保存内容</string>
+    <string name="backup_settings_screen_folders">文件夹</string>
+    <string name="backup_settings_screen_find_a_folder">查找文件夹</string>
+    <string name="backup_settings_screen_all_folders">全部文件夹</string>
+    <string name="backup_settings_screen_choose_folders">选择文件夹</string>
+    <string name="backup_settings_screen_include">包含</string>
+    <string name="backup_settings_screen_exclude">排除</string>
+    <string name="backup_settings_screen_follow_other_folders">跟随其他文件夹</string>
+    <string name="backup_settings_screen_also_include">同时包含</string>
+    <string name="backup_settings_screen_app_preferences">应用偏好设置</string>
+    <string name="backup_settings_screen_minimum_battery">最低电量要求</string>
+    <string name="backup_settings_screen_nextcloud">Nextcloud</string>
+    <string name="backup_settings_screen_webdav">WebDAV</string>
+    <string name="backup_settings_screen_username">用户名</string>
+    <string name="backup_settings_screen_password">密码</string>
+    <string name="backup_settings_screen_recovery_key">恢复密钥</string>
+
+    <!-- BookmarkTransferRows -->
+    <string name="bookmark_transfer_rows_choose_a_folder">选择一个文件夹</string>
+    <string name="bookmark_transfer_rows_select_a_folder_or_create_one_below">请选择一个文件夹或在下方新建。</string>
+    <string name="bookmark_transfer_rows_creating_folder">正在创建文件夹…</string>
+    <string name="bookmark_transfer_rows_new_folder">新建文件夹</string>
+
+    <!-- BookmarkTransferScreen -->
+    <string name="bookmark_transfer_screen_completed_batches_are_kept_if_you_cancel">若中途取消，已导入完成的批次将会保留。</string>
+    <string name="bookmark_transfer_screen_try_again">重试</string>
+    <string name="bookmark_transfer_screen_import_bookmarks">导入书签</string>
+    <string name="bookmark_transfer_screen_choose_another_file">选择其他文件</string>
+    <string name="bookmark_transfer_screen_existing_titles_and_descriptions_stay_previews_load_in">原有标题与描述将保留；保存链接后会在后台加载预览。</string>
+    <string name="bookmark_transfer_screen_keep_folders">保留原文件夹</string>
+    <string name="bookmark_transfer_screen_one_folder">合并到单个文件夹</string>
+    <string name="bookmark_transfer_screen_use_a_spaced_slash_between_folder_levels_matching_desti">文件夹层级之间请用带空格的斜杠（ / ）分隔。同名的目标文件夹将自动合并链接。</string>
+    <string name="bookmark_transfer_screen_bookmarks_outside_folders_stay_ungrouped">文件夹之外的书签将保持未分组状态。</string>
+    <string name="bookmark_transfer_screen_some_destinations_share_a_name_and_will_be_combined">部分目标文件夹名称相同，导入时将会合并。</string>
+    <string name="bookmark_transfer_screen_save_html_file">保存 HTML 文件</string>
+    <string name="bookmark_transfer_screen_choose_where_to_save_in_the_next_step">在下一步中选择保存位置</string>
+    <string name="bookmark_transfer_screen_bookmarks_html">书签 HTML</string>
+    <string name="bookmark_transfer_screen_urls_titles_dates_and_descriptions">网址、标题、日期与描述</string>
+    <string name="bookmark_transfer_screen_all_links">全部链接</string>
+    <string name="bookmark_transfer_screen_choose_folders">选择文件夹</string>
+
+    <!-- CaptureDraftRecoveryScreen -->
+    <string name="capture_draft_recovery_screen_a11y_draft_actions">草稿操作</string>
+
+    <!-- CaptureScreen -->
+    <string name="capture_screen_a11y_new_folder">新建文件夹</string>
+    <string name="capture_screen_new">新建</string>
+    <string name="capture_screen_no_custom_folders_yet">暂无自定义文件夹</string>
+    <string name="capture_screen_save_destination">保存位置</string>
+    <string name="capture_screen_got_it">知道了</string>
+    <string name="capture_screen_a11y_paste">粘贴</string>
+    <string name="capture_screen_draft_restored">草稿已恢复</string>
+    <string name="capture_screen_capture_your_thoughts_or_paste_clipboard_contents">记下您的想法，或粘贴剪贴板内容…</string>
+    <string name="capture_screen_nothing_to_preview_yet_start_typing_in_edit_mode">暂无可预览内容，请在编辑模式下开始输入！</string>
+    <string name="capture_screen_transcribing_audio">正在转录音频…</string>
+    <string name="capture_screen_audio_transcription_will_appear_here_or_you_can_type_yo">语音转录结果将显示在这里，您也可以直接输入笔记…</string>
+    <string name="capture_screen_nothing_to_preview_yet_record_audio_or_type_notes_in_ed">暂无可预览内容，请在编辑模式下录音或输入笔记！</string>
+    <string name="capture_screen_a11y_link">链接</string>
+    <string name="capture_screen_a11y_clear_url">清除网址</string>
+    <string name="capture_screen_extracting_real_time_link_preview">正在实时提取链接预览…</string>
+    <string name="capture_screen_a11y_error">错误</string>
+    <string name="capture_screen_extraction_failed">提取失败</string>
+    <string name="capture_screen_a11y_retry">重试</string>
+    <string name="capture_screen_retry">重试</string>
+    <string name="capture_screen_a11y_refresh">刷新</string>
+    <string name="capture_screen_refresh">刷新</string>
+    <string name="capture_screen_description">描述</string>
+    <string name="capture_screen_add_or_edit_link_description">添加或编辑链接描述…</string>
+    <string name="capture_screen_source_link">来源链接</string>
+    <string name="capture_screen_a11y_open_link">打开链接</string>
+    <string name="capture_screen_a11y_edit_mode">编辑模式</string>
+    <string name="capture_screen_edit_note">编辑笔记</string>
+    <string name="capture_screen_a11y_delete_file">删除文件</string>
+    <string name="capture_screen_shared_image_ocr">分享图片 OCR</string>
+    <string name="capture_screen_draw_mode">绘制模式</string>
+    <string name="capture_screen_a11y_selected_image">已选图片</string>
+    <string name="capture_screen_extracting_text">正在提取文字…</string>
+    <string name="capture_screen_review_extracted_links">查看提取的链接</string>
+    <string name="capture_screen_a11y_copy_url">复制网址</string>
+    <string name="capture_screen_confirm_save_selected_links">确认并保存所选链接</string>
+    <string name="capture_screen_search_movies_tv_shows_anime">搜索电影、剧集与动漫</string>
+    <string name="capture_screen_search_movies_tv_shows_anime_2">搜索电影、剧集、动漫…</string>
+    <string name="capture_screen_a11y_search">搜索</string>
+    <string name="capture_screen_a11y_clear_search">清除搜索</string>
+    <string name="capture_screen_selected_media_preview">已选媒体预览</string>
+    <string name="capture_screen_a11y_change">更改</string>
+    <string name="capture_screen_change">更改</string>
+    <string name="capture_screen_transcription_notes">转录文本 / 笔记：</string>
+    <string name="capture_screen_a11y_clear">清除</string>
+    <string name="capture_screen_a11y_retry_extraction">重试提取</string>
+    <string name="capture_screen_retry_extraction">重试提取</string>
+    <string name="capture_screen_no_preview_available">暂无可用预览</string>
+    <string name="capture_screen_click_to_attempt_metadata_extraction">点击以尝试提取元数据</string>
+    <string name="capture_screen_a11y_shared_visual_asset">分享的视觉素材</string>
+    <string name="capture_screen_title">标题</string>
+    <string name="capture_screen_title_cannot_exceed_200_characters">标题不能超过 200 个字符</string>
+    <string name="capture_screen_unsaved_edit_title">发现未保存的编辑</string>
+    <string name="capture_screen_unsaved_edit_message">您对此项目还有尚未完成的编辑草稿。</string>
+    <string name="capture_screen_unsaved_edit_warning">选择使用已保存版本将会删除此草稿。</string>
+    <string name="capture_screen_unsaved_edit_version_changed">在草稿保存之后，原项目已发生更改。请从已保存版本开始以清除旧草稿。</string>
+    <string name="capture_screen_unsaved_edit_corrupt">无法打开此草稿，请从已保存版本开始以清除它。</string>
+    <string name="capture_screen_restore_draft">恢复草稿</string>
+    <string name="capture_screen_use_saved">使用已保存版本</string>
+
+    <!-- ContinuousNoteEditor -->
+    <string name="continuous_note_editor_error_title">无法打开笔记</string>
+    <string name="continuous_note_editor_ok">确定</string>
+    <string name="continuous_note_editor_export_unsaved_edits">导出未保存的编辑</string>
+    <string name="continuous_note_editor_read_plain_text">以纯文本阅读</string>
+    <string name="continuous_note_editor_export">导出</string>
+    <string name="continuous_note_editor_retry_editing">重试编辑</string>
+    <string name="continuous_note_editor_the_saved_note_is_retained_reopen_it_or_use_note_recove">已保存的笔记安全保留。请重新打开它或使用“笔记恢复”。</string>
+    <string name="continuous_note_editor_find_in_note">在笔记中查找…</string>
+    <string name="continuous_note_editor_a11y_previous_match">上一个匹配</string>
+    <string name="continuous_note_editor_a11y_next_match">下一个匹配</string>
+    <string name="continuous_note_editor_a11y_toggle_replace">展开/收起替换</string>
+    <string name="continuous_note_editor_a11y_close_find_and_replace">关闭查找与替换</string>
+    <string name="continuous_note_editor_replace_with">替换为…</string>
+    <string name="continuous_note_editor_replace">替换</string>
+    <string name="continuous_note_editor_all">全部</string>
+
+    <!-- DetailScreen -->
+    <string name="detail_screen_preparing_share">正在准备分享…</string>
+    <string name="detail_screen_downloading_the_saved_media_so_it_can_be_shared">正在下载已保存的媒体文件以便分享。</string>
+    <string name="detail_screen_a11y_share_item">分享项目</string>
+    <string name="detail_screen_a11y_share">分享</string>
+    <string name="detail_screen_a11y_edit">编辑</string>
+    <string name="detail_screen_edit_item">编辑项目</string>
+    <string name="detail_screen_a11y_copy">复制</string>
+    <string name="detail_screen_code_snippet">代码片段</string>
+    <string name="detail_screen_a11y_fullscreen_image">全屏查看图片</string>
+
+    <!-- FeedbackScreen -->
+    <string name="feedback_screen_feedback_contributions">反馈与贡献</string>
+    <string name="feedback_screen_community_bug_reporting">社区与问题报告</string>
+    <string name="feedback_screen_bug_summary_title">问题摘要标题 *</string>
+    <string name="feedback_screen_e_g_ocr_preview_freezes_on_rotation">例如：旋转屏幕时 OCR 预览卡死</string>
+    <string name="feedback_screen_detailed_description">详细描述 *</string>
+    <string name="feedback_screen_describe_the_unexpected_behavior_and_steps_leading_up_t">请描述遇到的异常现象以及触发前的操作…</string>
+    <string name="feedback_screen_steps_to_reproduce_optional">复现步骤（可选）</string>
+    <string name="feedback_screen_add_step">添加步骤</string>
+    <string name="feedback_screen_no_steps_added_yet_tap_add_step_to_list_exact_reproduct">尚未添加步骤，轻触“+ 添加步骤”以列出具体复现步骤。</string>
+    <string name="feedback_screen_a11y_delete_step">删除步骤</string>
+    <string name="feedback_screen_screenshot_or_video_recording_optional">截图或录屏（可选）</string>
+    <string name="feedback_screen_a11y_remove">移除</string>
+    <string name="feedback_screen_attach_screenshot_or_recording">附加截图或录屏</string>
+    <string name="feedback_screen_bug_report_submitted_thank_you_for_helping_us_improve_c">Bug 报告已提交！感谢您帮助我们改进 Cobalt。</string>
+    <string name="feedback_screen_report_another">再反馈一个</string>
+    <string name="feedback_screen_preparing_github_issue">正在准备 GitHub Issue…</string>
+    <string name="feedback_screen_open_pre_filled_github_issue">打开预填好的 GitHub Issue</string>
+    <string name="feedback_screen_send_via_email_client">通过邮件客户端发送</string>
+    <string name="feedback_screen_share_or_save_report_file_md">分享或保存报告文件（MD）</string>
+    <string name="feedback_screen_feature_title">功能标题 *</string>
+    <string name="feedback_screen_e_g_obsidian_vault_sync">例如：支持与 Obsidian 库同步</string>
+    <string name="feedback_screen_what_problem_does_this_feature_solve">这项功能能解决什么问题？*</string>
+    <string name="feedback_screen_describe_the_friction_or_workflow_limitation_you_experi">请描述您在使用流程中遇到的不便或痛点…</string>
+    <string name="feedback_screen_proposed_solution_design">建议方案与设计思路 *</string>
+    <string name="feedback_screen_describe_how_you_envision_this_feature_working_in_cobal">请描述您设想中该功能在 Cobalt 里的交互与工作方式…</string>
+    <string name="feedback_screen_importance_priority_level">重要程度 / 优先级</string>
+    <string name="feedback_screen_i_consent_to_sharing_this_feature_request_to_help_guide">我同意分享此功能建议以协助规划 Cobalt 的后续路线图。</string>
+    <string name="feedback_screen_feature_request_submitted_we_love_your_ideas">功能建议已提交！非常感谢您的创意。</string>
+    <string name="feedback_screen_new_request">提交新建议</string>
+    <string name="feedback_screen_preparing_github_request">正在准备 GitHub 建议…</string>
+    <string name="feedback_screen_open_pre_filled_github_request">打开预填好的 GitHub 建议</string>
+    <string name="feedback_screen_share_or_save_request_file_md">分享或保存建议文件（MD）</string>
+
+    <!-- FoldersScreen -->
+    <string name="folders_screen_preparing_share">正在准备分享…</string>
+    <string name="folders_screen_downloading_the_saved_media_so_it_can_be_shared">正在下载已保存的媒体文件以便分享。</string>
+    <string name="folders_screen_folders">文件夹</string>
+    <string name="folders_screen_search_folders">搜索文件夹…</string>
+    <string name="folders_screen_a11y_search_icon">搜索图标</string>
+    <string name="folders_screen_a11y_clear_search">清除搜索</string>
+    <string name="folders_screen_system_categories">系统分类</string>
+    <string name="folders_screen_pinned_folders">置顶文件夹</string>
+    <string name="folders_screen_custom_folders">自定义文件夹</string>
+    <string name="folders_screen_no_custom_folders_yet">暂无自定义文件夹</string>
+    <string name="folders_screen_a11y_new_folder">新建文件夹</string>
+    <string name="folders_screen_a11y_customize">自定义</string>
+    <string name="folders_screen_a11y_pinned">已置顶</string>
+    <string name="folders_screen_a11y_capture">捕获</string>
+    <string name="folders_screen_this_folder_is_empty">此文件夹为空</string>
+    <string name="folders_screen_save_links_or_files_then_assign_them_to_this_folder_to">保存链接或文件后将其添加到此文件夹即可进行整理。</string>
+    <string name="folders_screen_voice_memo_transcription">语音备忘录转录</string>
+    <string name="folders_screen_full_details">查看完整详情</string>
+    <string name="folders_screen_open_in_browser">在浏览器中打开</string>
+    <string name="folders_screen_copy_to_clipboard">复制到剪贴板</string>
+    <string name="folders_screen_listen_play_audio">收听 / 播放音频</string>
+    <string name="folders_screen_move_assign_folders">移动 / 分配文件夹</string>
+    <string name="folders_screen_share">分享</string>
+    <string name="folders_screen_delete_folder">删除文件夹</string>
+    <string name="folders_screen_delete">删除</string>
+    <string name="folders_inner_nothing_here_yet">这里还是空的</string>
+    <string name="folders_inner_empty_subtitle">此文件夹为空，可添加笔记、链接、图片或其他任何项目。</string>
+    <string name="folders_inner_add_items">添加项目</string>
+    <string name="folders_inner_type_custom">自定义文件夹</string>
+    <string name="folders_inner_type_pinned">置顶文件夹</string>
+    <string name="folders_inner_type_system">系统分类</string>
+    <string name="folders_inner_search_hint">在文件夹内搜索…</string>
+    <string name="folders_inner_list_view_a11y">列表视图</string>
+    <string name="folders_inner_grid_view_a11y">网格视图</string>
+    <string name="folders_inner_more_options_a11y">文件夹选项</string>
+    <string name="folders_inner_no_matching_items">没有匹配的项目</string>
+    <string name="folders_inner_clear_filters">清除筛选</string>
+
+    <!-- HomePullSearchBar -->
+    <string name="home_pull_search_bar_search_saved_items">搜索已保存项目</string>
+    <string name="home_pull_search_bar_recent_captures">近期捕获</string>
+
+    <!-- HomeScreen -->
+    <string name="home_screen_a11y_clear_selection">取消选择</string>
+    <string name="home_screen_a11y_bulk_tag_folders">批量分配文件夹</string>
+    <string name="home_screen_a11y_bulk_delete_selected">批量删除所选项目</string>
+    <string name="home_screen_cobalt">Cobalt</string>
+    <string name="home_screen_a11y_filter_and_sort">筛选与排序</string>
+    <string name="home_screen_no_matching_items">没有匹配的项目</string>
+    <string name="home_screen_try_a_different_search">请尝试其他搜索词。</string>
+    <string name="home_screen_clear_search">清除搜索</string>
+    <string name="home_screen_clear_filter">清除筛选</string>
+    <string name="home_screen_nothing_saved_yet">还没有保存任何内容</string>
+    <string name="home_screen_your_saved_items_will_appear_here">您保存的项目会显示在这里。</string>
+    <string name="home_screen_add_something">添加内容</string>
+    <string name="home_screen_welcome_to_cobalt">欢迎使用 Cobalt</string>
+    <string name="home_screen_save_links_notes_images_code_and_anything_worth_keeping">保存链接、笔记、图片、代码以及任何值得留存的事物。</string>
+    <string name="home_screen_add_your_first_item">添加第一条内容</string>
+    <string name="home_screen_how_to_capture">如何快速捕获</string>
+    <string name="home_screen_your_cobalt_is_ready">Cobalt 已准备就绪！</string>
+    <string name="home_screen_share_from_any_app_or_add_notes_manually">可从任意应用分享过来，或手动新建笔记。</string>
+    <string name="home_screen_a11y_dismiss_guide">关闭引导</string>
+    <string name="home_screen_capture_links_photos_code_and_notes_in_seconds">几秒内即可捕获链接、照片、代码与笔记。</string>
+    <string name="home_screen_how_to_get_started">快速上手指南</string>
+    <string name="home_screen_any_app">任意应用</string>
+
+    <!-- LazyMarkdownNote -->
+    <string name="lazy_markdown_note_loading_note_content">正在加载笔记内容…</string>
+    <string name="lazy_markdown_note_this_note_has_no_text">此笔记暂无文字内容。</string>
+    <string name="lazy_markdown_note_loading_more_of_this_note">正在加载更多笔记内容…</string>
+    <string name="lazy_markdown_note_this_note_could_not_be_rendered_use_plain_text_or_expor">此笔记无法渲染，请使用纯文本阅读或导出，原文安全保留。</string>
+
+    <!-- LegalScreen -->
+    <string name="legal_screen_faq">常见问题</string>
+
+    <!-- MediaDetailScreen -->
+    <string name="media_detail_screen_change_status">更改状态</string>
+    <string name="media_detail_screen_genres">类型标签</string>
+    <string name="media_detail_screen_where_to_watch">观看平台</string>
+    <string name="media_detail_screen_synopsis">剧情简介</string>
+    <string name="media_detail_screen_view_more_info">查看更多信息</string>
+    <string name="media_detail_screen_view_on_trakt_tv">在 Trakt.tv 上查看</string>
+    <string name="media_detail_screen_open_source_link">打开来源链接</string>
+    <string name="media_detail_screen_trailer">预告片</string>
+
+    <!-- MediaHubScreen -->
+    <string name="media_hub_screen_media_hub">影音中心</string>
+    <string name="media_hub_screen_a11y_media_filter">影音筛选</string>
+    <string name="media_hub_screen_a11y_media_settings">影音设置</string>
+    <string name="media_hub_screen_a11y_search_media">搜索影视作品</string>
+    <string name="media_hub_screen_no_media_items_found">未找到影视项目</string>
+    <string name="media_hub_screen_reset_filters">重置筛选</string>
+
+    <!-- MediaSettingsScreen -->
+    <string name="media_settings_screen_titles_removed_in_cobalt_may_be_imported_again_during_t">清空后，此前在 Cobalt 中移除的作品可能会在下次 Trakt 同步时重新导入。您的 Trakt 账号数据不会被删除。</string>
+    <string name="media_settings_screen_server_url">服务器网址</string>
+    <string name="media_settings_screen_save_address">保存地址</string>
+    <string name="media_settings_screen_use_default_server">使用默认服务器</string>
+
+    <!-- MovieApiKeyScreen -->
+    <string name="movie_api_key_screen_api_key">API 密钥</string>
+    <string name="movie_api_key_screen_tmdb_v3_api_key">TMDB v3 API 密钥</string>
+    <string name="movie_api_key_screen_save_api_key">保存 API 密钥</string>
+    <string name="movie_api_key_screen_get_a_free_tmdb_api_key">获取免费 TMDB API 密钥</string>
+    <string name="movie_api_key_screen_saved_media">已保存影视</string>
+
+    <!-- NoteBodyPlainText -->
+    <string name="note_body_plain_text_this_note_is_too_large_for_recovery_display_use_export">此笔记过大，无法在恢复界面完整预览，请使用“导出”以保留完整正文。</string>
+    <string name="note_body_plain_text_this_note_could_not_be_read_its_saved_record_is_retaine">无法读取此笔记，但已保存的记录仍然完好保留。</string>
+
+    <!-- NoteMigrationScreen -->
+    <string name="note_migration_screen_this_tool_is_temporary_and_will_be_removed_soon_your_sa">此工具为临时迁移工具，后续版本将移除。您已保存的笔记将继续安全保留。</string>
+    <string name="note_migration_screen_unfinished_notes_and_their_originals_are_retained_retry">未完成的笔记及其原文均已保留，准备好后请重试。</string>
+    <string name="note_migration_screen_needs_attention">需要注意</string>
+    <string name="note_migration_screen_what_this_does">此操作的作用</string>
+    <string name="note_migration_screen_updates_markdown_note_storage_locally_and_verifies_each">在本地更新 Markdown 笔记存储格式并逐一校验每篇笔记。校验完成前会一直保留原始内容。</string>
+    <string name="note_migration_screen_cobalt_will_update_note_storage_on_this_device_and_veri">Cobalt 将在本设备上更新笔记存储格式并逐篇校验内容，校验完成前会保留原始内容。暂时关闭将返回主屏幕，重新打开 Cobalt 即可继续。</string>
+    <string name="note_migration_screen_try_again">重试</string>
+
+    <!-- NoteOlderCopiesScreen -->
+    <string name="note_older_copies_screen_no_older_copies_available">暂无早期版本</string>
+    <string name="note_older_copies_screen_a11y_copy_actions">版本操作</string>
+
+    <!-- NoteRecoveryScreen -->
+    <string name="note_recovery_screen_exporting_markdown">正在导出 Markdown</string>
+
+    <!-- NoteUnlinkedFilesScreen -->
+    <string name="note_unlinked_files_screen_showing_up_to_200_files_cleanup_reviews_all_eligible_fi">最多显示 200 个文件，执行清理时会扫描全部符合条件的文件。</string>
+    <string name="note_unlinked_files_screen_a11y_file_actions">文件操作</string>
+
+    <!-- PendingTraktChangesScreen -->
+    <string name="pending_trakt_changes_screen_connect_account">连接账号</string>
+    <string name="pending_trakt_changes_screen_retry_now">立即重试</string>
+    <string name="pending_trakt_changes_screen_manage_sync_categories">管理同步分类</string>
+
+    <!-- ProfileSettings -->
+    <string name="profile_settings_grant_overlay_permission">授予悬浮窗权限</string>
+    <string name="profile_settings_required_by_android_to_display_the_handle_over_other_ap">Android 需要此权限才能在其他应用上方显示侧边栏手柄，轻触前往系统设置。</string>
+
+    <!-- ReleaseUpdatesScreen -->
+    <string name="release_updates_screen_updates_changelog">更新与变更日志</string>
+    <string name="release_updates_screen_version_history_releases">版本历史与发布</string>
+    <string name="release_updates_screen_cobalt">Cobalt</string>
+    <string name="release_updates_screen_you_re_on_the_latest_version">当前已是最新版本</string>
+    <string name="release_updates_screen_check_again">重新检查</string>
+    <string name="release_updates_screen_checking_github">正在检查 GitHub…</string>
+    <string name="release_updates_screen_check_for_updates">检查更新</string>
+    <string name="release_updates_screen_auto_check_on_startup">启动时自动检查</string>
+    <string name="release_updates_screen_queries_github_releases_on_launch_disabled_by_default_f">启动应用时查询 GitHub 发布版本。为符合 F-Droid 规范，默认处于关闭状态。</string>
+    <string name="release_updates_screen_version_history">版本历史</string>
+    <string name="release_updates_screen_refresh">刷新</string>
+    <string name="release_updates_screen_current">当前版本</string>
+    <string name="release_updates_screen_new">新版</string>
+
+    <!-- ReminderTimeSheet -->
+    <string name="reminder_time_sheet_save_time">保存时间</string>
+
+    <!-- RichTextEditor -->
+    <string name="rich_text_editor_a11y_edit_mode">编辑模式</string>
+    <string name="rich_text_editor_edit">编辑</string>
+    <string name="rich_text_editor_a11y_preview_mode">预览模式</string>
+    <string name="rich_text_editor_preview">预览</string>
+    <string name="rich_text_editor_nothing_to_preview_yet_start_typing_in_edit_mode">暂无可预览内容，请在编辑模式下开始输入！</string>
+    <string name="rich_text_editor_previous">上一个</string>
+    <string name="rich_text_editor_next">下一个</string>
+
+    <!-- ScreeningMorningSettingsScreen -->
+    <string name="screening_morning_settings_screen_cobalt_screening">Cobalt · 影单推荐</string>
+    <string name="screening_morning_settings_screen_how_was_this_pick">这次推荐合口味吗？</string>
+    <string name="screening_morning_settings_screen_tap_a_question_to_give_feedback_or_update_progress">轻触问题即可提供反馈或更新观看进度。</string>
+    <string name="screening_morning_settings_screen_at_most_once_a_day_unanswered_questions_reduce_how_ofte">每天最多推送一次；若长期未回答，系统会自动降低提问频率。</string>
+    <string name="screening_morning_settings_screen_preview_notification">预览通知</string>
+    <string name="screening_morning_settings_screen_reset_recommendation_learning">重置推荐学习数据？</string>
+    <string name="screening_morning_settings_screen_clear_local_preferences_hidden_picks_and_pauses_your_sa">将清除本地偏好、隐藏名单与暂缓记录；您已保存的作品与进度保持不变。</string>
+    <string name="screening_morning_settings_screen_reset">重置</string>
+
+    <!-- ScreeningRecommendationsScreen -->
+    <string name="screening_recommendations_screen_what_do_you_think">你觉得怎么样？</string>
+    <string name="screening_recommendations_screen_start_again">从头再看</string>
+    <string name="screening_recommendations_screen_try_again">重试</string>
+
+    <!-- ScreeningTasteComponents -->
+    <string name="screening_taste_components_open_saved_title">打开已保存作品</string>
+    <string name="screening_taste_components_ranking_points">排序得分</string>
+    <string name="screening_taste_components_score_details">分数详情</string>
+    <string name="screening_taste_components_ranking_points_compare_your_saved_titles_they_are_not_a">排序得分用于比较您资料库中已保存作品的推荐优先级，而非喜爱程度百分比。</string>
+    <string name="screening_taste_components_search_saved_titles">搜索已保存作品</string>
+    <string name="screening_taste_components_saved_titles">已保存作品</string>
+
+    <!-- ScreeningTasteScreen -->
+    <string name="screening_taste_screen_try_again">重试</string>
+    <string name="screening_taste_screen_no_learning_history_yet_feedback_changes_will_appear_he">暂无学习历史，您的反馈变更记录会显示在这里。</string>
+    <string name="screening_taste_screen_no_hidden_titles_suggestions_you_hide_will_appear_here">暂无隐藏作品，您隐藏的推荐作品会显示在这里。</string>
+    <string name="screening_taste_screen_recommend_again">重新允许推荐</string>
+    <string name="screening_taste_screen_no_feedback_for_this_genre_yet">此类型暂无反馈记录。</string>
+    <string name="screening_taste_screen_learning_details">学习详情</string>
+    <string name="screening_taste_screen_what_this_changes">这将改变什么</string>
+    <string name="screening_taste_screen_clear_thumb">清除评价</string>
+    <string name="screening_taste_screen_open_saved_title">打开已保存作品</string>
+    <string name="screening_taste_screen_this_is_the_explanation_saved_with_that_suggestion">这是随当时该条推荐一并保存的说明。</string>
+    <string name="screening_taste_screen_score_details">分数详情</string>
+    <string name="screening_taste_screen_no_score_details_were_recorded">未记录任何分数明细。</string>
+    <string name="screening_taste_screen_your_ratings_thumbs_and_screening_responses_guide_your">您的评分、点赞/点踩以及影单问答回复都会指导后续推荐。所有类型都会保留在您的口味画像中，“其他”分类则用于保持总览整洁。</string>
+    <string name="screening_taste_screen_opening_a_title_or_leaving_a_question_unanswered_adds_n">仅打开作品详情或未回答问题不会产生偏好反馈。</string>
+    <string name="screening_taste_screen_dates_are_shown_only_when_recorded_reset_clears_screeni">仅当存在记录时显示日期。重置仅清空影单推荐反馈，您已保存的评分与观看进度不受影响。</string>
+    <string name="screening_taste_screen_reset_feedback">重置反馈？</string>
+    <string name="screening_taste_screen_clear_your_screening_thumbs_and_question_responses_your">清除影单推荐的点赞/点踩和问答回复？您已保存的评分和观看进度会保留，且评分仍会继续指导推荐。</string>
+    <string name="screening_taste_screen_clear_screening_feedback">清除影单反馈</string>
+    <string name="screening_taste_screen_keep_feedback">保留反馈</string>
+
+    <!-- ScreeningWidgetSettingsScreen -->
+    <string name="screening_widget_settings_screen_no_eligible_picks_for_this_source_choose_another_source">此分类下没有符合推荐条件的作品，请选择其他来源或在“影音”中更新已保存作品。</string>
+    <string name="screening_widget_settings_screen_cancel_new_widget">取消新建小组件</string>
+    <string name="screening_widget_settings_screen_choose_which_saved_titles_this_card_recommends_before_a">在添加到主屏幕前，先选择此卡片应推荐哪些类别的已保存作品。</string>
+    <string name="screening_widget_settings_screen_set_up_screening_card">设置影单推荐卡片</string>
+    <string name="screening_widget_settings_screen_try_again">重试</string>
+    <string name="screening_widget_settings_screen_remove_this_card_from_cobalt">从 Cobalt 移除此卡片配置？</string>
+    <string name="screening_widget_settings_screen_remove_the_widget_from_your_home_screen_first_this_clea">请先从手机主屏幕移除该小组件。此操作会清除其已保存的小组件配置，但您保存的作品与反馈不会丢失。</string>
+    <string name="screening_widget_settings_screen_remove_saved_card">移除已保存卡片</string>
+    <string name="screening_widget_settings_screen_keep_card">保留卡片</string>
+    <string name="screening_widget_settings_screen_add_from_your_home_screen">从主屏幕添加</string>
+    <string name="screening_widget_settings_screen_long_press_an_empty_space_on_your_home_screen_open_widg">长按手机主屏幕空白处，打开“小组件”，选择 Cobalt → 影单推荐卡片。放置前可先挑选推荐来源。</string>
+    <string name="screening_widget_settings_screen_got_it">知道了</string>
+
+    <!-- SearchScreen -->
+    <string name="search_screen_a11y_search">搜索</string>
+    <string name="search_screen_search">搜索…</string>
+    <string name="search_screen_a11y_clear_search">清除搜索</string>
+    <string name="search_screen_all">全部</string>
+    <string name="search_screen_recent_searches">最近搜索</string>
+    <string name="search_screen_clear_history">清空历史</string>
+    <string name="search_screen_suggested_items">推荐查看</string>
+    <string name="search_screen_a11y_sort">排序</string>
+    <string name="search_screen_no_items_saved_yet">暂无已保存项目</string>
+    <string name="search_screen_no_results_found">未找到匹配结果</string>
+    <string name="search_screen_try_adjusting_your_search_or_filters">请尝试调整搜索关键词或筛选条件</string>
+
+    <!-- SupportScreen -->
+    <string name="support_screen_help_support">帮助与支持</string>
+    <string name="support_screen_knowledge_base_faq">知识库与常见问题</string>
+    <string name="support_screen_how_can_we_help">有什么可以帮您？</string>
+    <string name="support_screen_search_faqs_or_explore_categories_below">搜索常见问题或浏览下方分类</string>
+    <string name="support_screen_search_help_articles_faqs">搜索帮助文档与常见问题…</string>
+    <string name="support_screen_a11y_search">搜索</string>
+    <string name="support_screen_a11y_clear">清除</string>
+    <string name="support_screen_categories">问题分类</string>
+    <string name="support_screen_was_this_helpful">这条解答对您有帮助吗？</string>
+    <string name="support_screen_a11y_helpful">有帮助</string>
+    <string name="support_screen_a11y_not_helpful">没有帮助</string>
+    <string name="support_screen_copy">复制</string>
+    <string name="support_screen_still_need_help">还需要进一步帮助？</string>
+    <string name="support_screen_submit_a_bug_report_or_suggest_a_new_feature_directly_t">直接向开发团队提交 Bug 报告或新功能建议。</string>
+    <string name="support_screen_report_bug">反馈 Bug</string>
+    <string name="support_screen_feature_request">功能建议</string>
+
+    <!-- TraktSyncSettingsScreen -->
+    <string name="trakt_sync_settings_screen_disconnect_account">断开账号连接</string>
+    <string name="trakt_sync_settings_screen_sign_in_securely_in_your_browser_your_password_stays_wi">通过浏览器安全登录，您的密码不会经过 Cobalt，仅由 Trakt 保管。</string>
+    <string name="trakt_sync_settings_screen_connect_with_trakt">使用 Trakt 连接</string>
+    <string name="trakt_sync_settings_screen_sign_in_with_a_device_code">使用设备激活码登录</string>
+    <string name="trakt_sync_settings_screen_connect_trakt">连接 Trakt</string>
+    <string name="trakt_sync_settings_screen_requesting_secure_code_from_trakt">正在向 Trakt 请求安全激活码…</string>
+    <string name="trakt_sync_settings_screen_please_approve_access_in_your_web_browser_cobalt_will_a">请在浏览器中同意授权，授权完成后 Cobalt 将自动连接。</string>
+    <string name="trakt_sync_settings_screen_open_browser">打开浏览器</string>
+    <string name="trakt_sync_settings_screen_exchanging_authorization_code_with_trakt">正在与 Trakt 交换授权令牌…</string>
+    <string name="trakt_sync_settings_screen_enter_this_activation_code_at_the_link_below_to_connect">请打开下方链接并输入此激活码以连接 Cobalt：</string>
+    <string name="trakt_sync_settings_screen_copy_code">复制激活码</string>
+    <string name="trakt_sync_settings_screen_open_trakt">打开 Trakt</string>
+    <string name="trakt_sync_settings_screen_trakt_connected">Trakt 已连接</string>
+    <string name="trakt_sync_settings_screen_dismiss">关闭</string>
+    <string name="trakt_sync_settings_screen_try_again">重试</string>
+    <string name="trakt_sync_settings_screen_client_id">Client ID</string>
+    <string name="trakt_sync_settings_screen_default_cobalt_client_id">默认 Cobalt Client ID</string>
+    <string name="trakt_sync_settings_screen_base_url">基础地址（Base URL）</string>
+    <string name="trakt_sync_settings_screen_https_api_trakt_tv">https://api.trakt.tv/</string>
+    <string name="trakt_sync_settings_screen_redirect_uri">回调地址（Redirect URI）</string>
+    <string name="trakt_sync_settings_screen_https_cobalt_hanan_bhatti_site_callback">https://cobalt.hanan-bhatti.site/callback</string>
+    <string name="trakt_sync_settings_screen_save_credentials">保存凭据</string>
+    <string name="trakt_sync_settings_screen_use_default_credentials">使用默认凭据</string>
+    <string name="trakt_sync_settings_screen_disconnect_trakt">断开 Trakt？</string>
+    <string name="trakt_sync_settings_screen_this_will_remove_your_trakt_account_session_from_cobalt">这将从 Cobalt 中移除您的 Trakt 账号会话并尝试在服务端撤销令牌；您在 Cobalt 中已保存的电影和剧集数据将保持完好。</string>
+    <string name="trakt_sync_settings_screen_disconnect">断开连接</string>
+
+    <!-- UnifiedNoteBody -->
+    <string name="unified_note_body_the_note_body_is_unavailable_its_record_is_retained_see">笔记正文暂不可用，记录本身已保留，请前往“设置 → 数据迁移”查看。</string>
+    <string name="unified_note_body_a11y_find_in_note">在笔记中查找</string>
+    <string name="unified_note_body_a11y_note_actions">笔记操作</string>
+    <string name="unified_note_body_ok">确定</string>
+
+    <!-- WebCompanionSettingsScreen -->
+    <string name="web_companion_settings_screen_desktop_browser_address">电脑浏览器访问地址</string>
+    <string name="web_companion_settings_screen_a11y_copy_url">复制网址</string>
+    <string name="web_companion_settings_screen_authentication_pin">认证 PIN 码</string>
+    <string name="web_companion_settings_screen_rotate_pin">轮换 PIN 码</string>
+
+    <!-- WidgetSettingsScreen -->
+    <string name="widget_settings_screen_folder_color">文件夹颜色</string>
+    <string name="widget_settings_screen_folio_follows_this_folder_s_color">口袋文件夹跟随此文件夹的颜色</string>
+    <string name="widget_settings_screen_this_folder_is_empty_tap_the_widget_to_add_your_first_n">此文件夹为空，轻触小组件即可添加第一篇笔记。</string>
+    <string name="widget_settings_screen_cancel_new_widget">取消新建小组件</string>
+    <string name="widget_settings_screen_choose_a_folder">选择一个文件夹</string>
+    <string name="widget_settings_screen_remove_this_folio_from_cobalt">从 Cobalt 移除此口袋文件夹配置？</string>
+    <string name="widget_settings_screen_remove_the_widget_from_your_home_screen_first_this_clea">请先从主屏幕移除该小组件。此操作仅清除小组件配置，文件夹与笔记均安全保留。</string>
+    <string name="widget_settings_screen_remove_saved_folio">移除已保存配置</string>
+    <string name="widget_settings_screen_keep_folio">保留配置</string>
+    <string name="widget_settings_screen_add_from_your_home_screen">从主屏幕添加</string>
+    <string name="widget_settings_screen_long_press_an_empty_space_on_your_home_screen_open_widg">长按手机主屏幕空白处，打开“小组件”，选择 Cobalt → 口袋文件夹。放置前可先选择要展示的文件夹。</string>
+    <string name="widget_settings_screen_got_it">知道了</string>
+    <string name="widget_settings_screen_choose_folder">选择文件夹</string>
+    <string name="widget_settings_screen_new_folder">新建文件夹</string>
+    <string name="widget_settings_screen_couldn_t_create_the_folder_please_try_again">无法创建文件夹，请重试。</string>
+
+    <!-- WidgetSetupMenu -->
+    <string name="widget_setup_menu_widget_options">小组件选项</string>
+    <string name="widget_setup_menu_remove_saved_setup">移除已保存配置</string>
+    <string name="widget_setup_menu_clear_this_widget_s_saved_configuration">清除此小组件已保存的配置</string>
+
+    <!-- FolioConfigurationActivity -->
+    <string name="folio_configuration_activity_open_cobalt_first">请先打开 Cobalt</string>
+    <string name="folio_configuration_activity_finish_note_recovery_or_migration_in_cobalt_before_sett">在配置桌面小组件之前，请先在 Cobalt 中完成笔记恢复或存储迁移。</string>
+
+    <!-- ScreeningConfigurationActivity -->
+    <string name="screening_configuration_activity_open_cobalt_first">请先打开 Cobalt</string>
+    <string name="screening_configuration_activity_finish_note_recovery_or_migration_in_cobalt_before_sett">在配置桌面小组件之前，请先在 Cobalt 中完成笔记恢复或存储迁移。</string>
+    <string name="quick_share_item_position">第 %1$d/%2$d 个分享项目</string>
+    <string name="welcome_links">链接</string>
+    <string name="welcome_images">图片</string>
+    <string name="welcome_notes">笔记</string>
+
+    <!-- Media details -->
+    <string name="media_info_premiered">首播时间</string>
+    <string name="media_info_status">连载状态</string>
+    <string name="media_info_episodes">总集数</string>
+    <string name="media_info_chapters">总话数</string>
+    <string name="media_info_volumes">总卷数</string>
+    <string name="media_info_ending">完结时间</string>
+    <string name="media_info_runtime">单集/片长</string>
+    <string name="media_info_total_runtime">总时长</string>
+    <string name="media_info_network">播出平台/电视台</string>
+    <string name="media_info_country">国家/地区</string>
+    <string name="media_info_language">语言</string>
+    <string name="media_info_age_rating">分级</string>
+    <string name="media_info_seasons">季数</string>
+    <string name="media_info_plays">播放量</string>
+    <string name="media_info_watchers">观看人数</string>
+    <string name="media_info_lists">片单收录</string>
+    <string name="media_info_favorites">收藏人数</string>
+    <string name="media_info_trakt">Trakt</string>
+    <string name="media_info_tmdb">TMDB</string>
+    <string name="media_info_imdb">IMDb</string>
+    <string name="media_info_myanimelist">MyAnimeList</string>
+    <string name="media_info_official_website">官方网站</string>
+    <string name="media_info_runtime_minutes">%1$d 分钟</string>
+    <string name="media_info_score_out_of_ten">%1$.1f/10</string>
+    <string name="media_info_trakt_score">Trakt %1$d%%</string>
+    <string name="media_info_tmdb_score">TMDB %1$.1f/10</string>
+    <string name="media_info_metacritic_score">Metacritic %1$.0f/100</string>
+    <string name="media_info_season_score">第 %1$d 季 · %2$d%%</string>
+    <string name="media_info_budget">预算 · %1$s</string>
+    <string name="media_info_revenue">票房 · %1$s</string>
+    <plurals name="media_info_trakt_votes">
+        <item quantity="other">%1$d 次 Trakt 投票</item>
+    </plurals>
+
+    <!-- Trakt media controls -->
+    <string name="trakt_controls_season_progress">%1$s · %2$d/%3$d</string>
+    <string name="trakt_controls_progress_percent">%1$d%%</string>
+    <string name="trakt_controls_show_watched">已看 %1$d / %2$d 集</string>
+    <string name="trakt_controls_season_page">%1$d / %2$d</string>
+    <string name="trakt_controls_season_watched">本季已看 %1$d / %2$d 集</string>
+    <string name="trakt_controls_episode_number">第 %1$d 集</string>
+    <string name="trakt_controls_not_rated">未评分</string>
+    <string name="trakt_controls_clear_rating">清除评分</string>
+    <string name="trakt_controls_remove_watchlist">移出想看列表</string>
+    <string name="trakt_controls_add_watchlist">加入想看列表</string>
+    <string name="trakt_controls_previous_season">上一季</string>
+    <string name="trakt_controls_next_season">下一季</string>
+    <string name="trakt_controls_close_episodes">收起分集</string>
+    <string name="trakt_controls_saved_queued">已在本地保存，已加入 Trakt 同步队列。</string>
+    <string name="trakt_controls_saved_local">已保存在本地设备。</string>
+    <string name="trakt_controls_save_failed">无法保存，请重试。</string>
+    <string name="trakt_controls_refresh_failed">无法刷新剧集信息，请重试。您此前保存的详情仍可查看。</string>
+    <string name="trakt_controls_plan_to_watch">想看</string>
+    <string name="trakt_controls_watching">在看</string>
+    <string name="trakt_controls_completed">已看</string>
+    <string name="trakt_controls_dropped">弃看</string>
+    <string name="media_status_not_started">未开始</string>
+    <string name="media_status_rewatching">重温中</string>
+    <string name="media_status_on_hold">搁置</string>
+    <string name="media_status_planned">计划中</string>
+    <string name="media_sheet_watch_status_title">观看状态</string>
+    <string name="media_sheet_your_rating_title">您的评分</string>
+    <string name="media_rate_action">评分</string>
+    <string name="trakt_controls_specials">特别篇</string>
+    <string name="trakt_controls_season_number">第 %1$d 季</string>
+    <string name="trakt_controls_rewatch_progress">重温中 · %1$d%%</string>
+    <string name="trakt_controls_episode_progress">观看中 · %1$d%%</string>
+    <string name="trakt_controls_watched">已看过</string>
+
+    <!-- Text import -->
+    <string name="text_import_splitting">正在拆分文档</string>
+    <string name="text_import_importing">正在导入文档</string>
+    <string name="text_import_cancelled">导入已取消</string>
+    <string name="text_import_partial">部分文件未能导入</string>
+    <string name="text_import_too_large">文档过大</string>
+    <string name="text_import_failed">未能完成导入</string>
+    <string name="text_import_imported_notes">已导入笔记</string>
+    <string name="text_import_complete">导入完成</string>
+    <string name="text_import_progress">进度</string>
+    <string name="text_import_result">结果</string>
+    <string name="text_import_importing_many">正在导入文档…</string>
+    <string name="text_import_reading">正在读取并保存…</string>
+    <string name="text_import_ready">文档已导入。</string>
+    <string name="text_import_processed">已处理</string>
+    <string name="text_import_read_before_stop">停止前已读取</string>
+    <string name="text_import_imported">已导入</string>
+    <string name="text_import_saving_part">正在保存第 %1$d 部分…</string>
+    <plurals name="text_import_parts_saved">
+        <item quantity="other">已保存 %1$d 部分</item>
+    </plurals>
+    <string name="text_import_large_saved">笔记已保存，您也可以将其拆分为多篇小笔记。</string>
+    <string name="text_import_document_saved">文档已保存。</string>
+    <string name="text_import_source_safe">导入已取消，您的源文件保持不变。</string>
+    <string name="text_import_size_limit">此文件超过 55 MB 上限，请拆分后以导入全文。您的源文件保持不变。</string>
+    <string name="text_import_read_failed">无法导入此文件。请确认它可以作为文本文件打开后再试，源文件保持不变。</string>
+    <string name="text_import_already_running">请等待当前导入完成后再试。</string>
+    <string name="text_import_batch_limit">单次最多分享 100 个文件，未导入任何文件。</string>
+    <string name="text_import_batch_progress">正在导入第 %1$d / %2$d 个文件</string>
+    <string name="text_import_batch_canceled">导入已取消。已保存笔记：%1$d 篇。源文件保持不变。</string>
+    <string name="text_import_split_saved">已保存部分：%1$d。您的源文件保持不变。</string>
+    <string name="text_import_split_canceled">拆分已取消，已保存 %1$d 部分。您可重试而不会重复保存已完成部分。</string>
+    <string name="text_import_split_failed">拆分已停止，已保存 %1$d 部分。源文件保持不变，重试即可继续完成。</string>
+    <string name="text_import_batch_partial">已导入 %1$d / %2$d 个文件（失败 %3$d 个）。请单独导入失败文件以查看具体原因。</string>
+    <string name="text_import_batch_complete">已导入 %1$d / %2$d 个文件。</string>
+    <string name="a11y_search_saved_items">搜索已保存项目</string>
+    <string name="a11y_minimum_battery">最低电量要求</string>
+    <string name="a11y_add_options">添加选项</string>
+    <string name="a11y_search_saved_titles">搜索已保存作品</string>
+    <string name="a11y_star_rating">满分 5 星中 %1$s 星，10 分制 %2$d 分</string>
+    <string name="a11y_expanded">已展开</string>
+    <string name="a11y_collapsed">已收起</string>
+    <string name="a11y_item_options">%1$s 的选项</string>
+    <string name="a11y_about_setting">关于%1$s</string>
+    <string name="a11y_details_expanded">详情已展开</string>
+    <string name="a11y_details_collapsed">详情已收起</string>
+    <string name="a11y_rating_badge">%1$s：%2$s</string>
+    <string name="a11y_media_backdrop">%1$s 的剧照背景</string>
+    <string name="backup_inventory_library">资料库</string>
+    <string name="backup_inventory_selected">已选</string>
+    <string name="backup_inventory_waiting">等待中</string>
+    <string name="backup_inventory_loading">加载中</string>
+    <string name="backup_inventory_metric">%1$s：%2$s</string>
+    <string name="ai_usage_date_tokens">%1$s · 服务商报告的 Token</string>
+    <string name="ai_usage_date_responses">%1$s · 已记录的响应</string>
+    <string name="ai_usage_bar_tokens">%1$s。报告的 Token 数：%2$s。未返回计数的响应：%3$s。</string>
+    <string name="ai_usage_bar_responses">%1$s。响应次数：%2$s。未返回 Token 计数的响应：%3$s。</string>
+    <string name="ai_provider_api_key">%1$s API 密钥</string>
+    <string name="ai_hide_api_key">隐藏 API 密钥</string>
+    <string name="ai_show_api_key">显示 API 密钥</string>
+    <string name="ai_get_gemini_key">在 AI Studio 获取密钥</string>
+    <string name="ai_get_provider_key">获取 %1$s API 密钥</string>
+    <string name="ai_custom_endpoint">OpenAI 兼容接口地址</string>
+    <string name="ai_use_provider_key">使用您自己的 %1$s API 密钥</string>
+    <string name="survey_version">v%1$s</string>
+    <string name="survey_rating_score">%1$d / 10</string>
+    <string name="survey_rating_unanswered">未作答</string>
+    <string name="survey_rating_description">%1$d / 10 分</string>
+    <string name="survey_rating_choose">未作答，拖动滑块即可评分。</string>
+    <string name="survey_rating_scale_label">%1$d · %2$s</string>
+    <string name="backup_saved_selected">已保存 %1$s（共选择 %2$s）</string>
+    <string name="backup_attention_action">查看 %1$s 个需要注意的项目</string>
+    <string name="feedback_step_hint">第 %1$d 步…</string>
+    <string name="support_all_topics_count">全部主题（%1$d）</string>
+    <string name="support_topic_count">%1$s（%2$d）</string>
+    <string name="editor_section_count">正在编辑短片段 · 第 %1$d–%2$d / %3$d 个字符</string>
+    <string name="trakt_controls_movie_percent">%1$s%%</string>
+    <string name="trakt_controls_episode_short">第 %1$d 集</string>
+    <string name="trakt_controls_episode_short_padded">E%1$02d</string>
+    <string name="trakt_controls_episode_date">%1$s · %2$s</string>
+    <string name="screening_taste_calculated">计算于 %1$s · 数值已取整</string>
+    <string name="trakt_pending_preview">显示前 %1$d 项更改，随同步进度将陆续显示更多。</string>
+    <plurals name="screening_taste_count">
+        <item quantity="other">%1$d 部作品 · %2$s</item>
+    </plurals>
+    <plurals name="screening_taste_based_on">
+        <item quantity="other">基于 %1$d 部作品</item>
+    </plurals>
+    <string name="trakt_pending_update_rating">更新个人评分</string>
+    <string name="trakt_pending_clear_rating">清除个人评分</string>
+    <string name="trakt_pending_add_history">添加观看记录</string>
+    <string name="trakt_pending_remove_history">移除观看记录</string>
+    <string name="trakt_pending_saved_change">已保存的更改</string>
+    <string name="trakt_pending_status">同步状态</string>
+    <string name="trakt_pending_connect">连接 Trakt 以进行同步</string>
+    <string name="trakt_pending_delivered">所有更改已同步送达</string>
+    <string name="trakt_pending_waiting">等待同步</string>
+    <string name="trakt_pending_saved_title">已保存作品</string>
+    <string name="trakt_pending_paused">该分类同步已暂停</string>
+    <string name="trakt_pending_queued">排队中 · 需要连接至 Trakt</string>
+    <string name="trakt_pending_title">待同步的 Trakt 更改</string>
+    <string name="trakt_pending_subtitle">待上传的电影与剧集记录</string>
+    <plurals name="trakt_pending_count">
+        <item quantity="other">%1$d 项待同步更改</item>
+    </plurals>
+    <string name="trakt_pending_offline_help">您的记录已保存在本地，连接 Trakt 后即可同步。</string>
+    <string name="trakt_pending_connected_help">更改会暂存于此直到同步完成，可在账号设置中重新启用已暂停的同步分类。</string>
+    <string name="trakt_pending_schedule_failed">无法调度同步任务，您的更改已保存，请重试。</string>
+    <string name="trakt_pending_retry_at">将于 %1$s 重试</string>
+    <string name="about_screen_section_what_makes_cobalt_different">Cobalt 的独特之处</string>
+    <string name="about_screen_section_the_story">开发故事</string>
+    <string name="about_screen_section_links_software">链接与软件信息</string>
+    <string name="ai_advanced_settings_screen_section_text_detail">文字细节程度</string>
+    <string name="ai_advanced_settings_screen_section_capture_instructions">识别指令</string>
+    <string name="ai_models_settings_screen_section_provider">服务商</string>
+    <string name="ai_models_settings_screen_section_models">模型</string>
+    <string name="ai_models_settings_screen_section_activity">使用情况</string>
+    <string name="ai_usage_settings_screen_section_by_task_responses">按任务 · 响应次数</string>
+    <string name="ai_usage_settings_screen_section_by_provider_reported_tokens">按服务商 · 报告 Token</string>
+    <string name="background_activity_settings_screen_section_battery">电池</string>
+    <string name="background_activity_settings_screen_section_background_features">后台功能</string>
+    <string name="background_activity_settings_screen_section_help">帮助</string>
+    <string name="bookmark_transfer_screen_section_bookmarks">书签</string>
+    <string name="bookmark_transfer_screen_section_notes">笔记</string>
+    <string name="bookmark_transfer_screen_section_help">帮助</string>
+    <string name="bookmark_transfer_screen_section_review_import">预览导入</string>
+    <string name="bookmark_transfer_screen_section_summary">摘要</string>
+    <string name="media_settings_screen_section_accounts_api_keys">账号与 API 密钥</string>
+    <string name="media_settings_screen_section_search_sources">搜索源</string>
+    <string name="media_settings_screen_section_anime_manga">动漫与漫画</string>
+    <string name="media_settings_screen_section_sync_removed_titles">同步与已移除作品</string>
+    <string name="movie_api_key_screen_section_api_key">API 密钥</string>
+    <string name="movie_api_key_screen_section_media_activity">媒体动态</string>
+    <string name="screening_widget_settings_screen_section_recommendations">推荐</string>
+    <string name="screening_widget_settings_screen_section_reminders">提醒</string>
+    <string name="trakt_sync_settings_screen_section_account">账号</string>
+    <string name="trakt_sync_settings_screen_section_sync_categories">同步分类</string>
+    <string name="trakt_sync_settings_screen_section_advanced">高级</string>
+    <string name="widget_settings_screen_section_available_widgets">可用小组件</string>
+    <string name="widget_settings_screen_section_coming_soon">敬请期待</string>
+    <string name="ai_usage_image_task">图像文字提取</string>
+    <string name="ai_usage_audio_task">音频语音转录</string>
+    <string name="ai_usage_text_task">语音文本排版</string>
+    <string name="ai_usage_reported_tokens">报告的 Token 数</string>
+    <string name="ai_usage_empty">暂无使用记录，您的识图捕获与语音笔记将统计于此。</string>
+    <string name="ai_usage_chart_hint">Token 数量来自服务商返回的统计，轻触某一天可查看详情。</string>
+    <string name="ai_usage_image_help">从图片或截图中提取标题、正文和链接的 AI 请求响应。</string>
+    <string name="ai_usage_audio_help">将录音中的语音转录为文本的 AI 请求响应。</string>
+    <string name="ai_usage_text_help">将已转录语音整理为 Markdown 排版的 AI 请求响应。日常手动编辑笔记不计入此处。</string>
+    <plurals name="ai_usage_missing_tokens">
+        <item quantity="other">图表已跳过 %1$d 次未返回 Token 计数的响应。</item>
+    </plurals>
+    <string name="home_choose_folders">选择文件夹</string>
+    <string name="home_choose_folders_item">为“%1$s”选择文件夹。</string>
+    <string name="home_add_to_folder">添加到文件夹</string>
+    <string name="home_add_to_folder_hint">为所选的 %1$d 个项目选择文件夹。</string>
+    <string name="home_share_step_title">从其他应用分享</string>
+    <string name="home_share_step_body">打开任意应用并点击“分享”。</string>
+    <string name="home_select_step_title">选择 Cobalt</string>
+    <string name="home_select_step_body">在系统分享菜单中轻触 Cobalt。</string>
+    <string name="home_manual_step_title">或在 Cobalt 内直接添加</string>
+    <string name="home_manual_step_body">轻触 + 按钮添加笔记、链接或代码片段。</string>
+    <string name="folder_picker_no_match">没有匹配的文件夹</string>
+    <string name="folder_picker_empty">暂无文件夹</string>
+    <string name="folder_picker_apply">应用（%1$d）</string>
+    <plurals name="folder_picker_item_count">
+        <item quantity="other">%1$d 项</item>
+    </plurals>
+    <string name="media_allow_titles_again">允许作品重新同步返回</string>
+    <string name="detail_leave_app">离开应用</string>
+    <string name="widget_review_removal">确认移除</string>
+    <string name="screening_genre_no_evidence">暂无依据</string>
+    <plurals name="screening_genre_title_count">
+        <item quantity="other">%1$d 部作品</item>
+    </plurals>
+    <plurals name="screening_genre_evidence">
+        <item quantity="other">%1$s：%2$s。基于 %3$d 部作品。</item>
+    </plurals>
+    <string name="media_chart_range_24_hours">24 小时</string>
+    <string name="media_chart_range_7_days">7 天</string>
+    <string name="media_chart_range_30_days">30 天</string>
+    <string name="media_chart_activity_on">%1$s 动态</string>
+    <string name="media_chart_range_total">总项目数 · %1$s</string>
+    <string name="bookmark_review_folders">预览文件夹</string>
+    <string name="bookmark_one_destination">目标位置：%1$s</string>
+    <string name="bookmark_keep_folders">保留原文件夹、重命名或指定目标位置</string>
+    <string name="bookmark_review_links">预览链接</string>
+    <string name="bookmark_review_links_description">核对标题、网址与描述</string>
+    <string name="bookmark_choose_contents">选择链接与文件夹</string>
+    <string name="bookmark_all_with_archive">全部链接（含已归档链接）</string>
+    <string name="bookmark_all_without_archive">全部链接（不含已归档链接）</string>
+    <plurals name="bookmark_selected_folder_count">
+        <item quantity="other">已选 %1$s 个文件夹</item>
+    </plurals>
+    <string name="folders_delete_confirmation">删除“%1$s”？您已保存的项目不会丢失。</string>
+    <string name="folders_archive_title">归档</string>
+    <plurals name="folders_item_count">
+        <item quantity="other">%1$d 项</item>
+    </plurals>
+    <plurals name="folders_archived_item_count">
+        <item quantity="other">%1$d 个已归档项目</item>
+    </plurals>
+    <string name="archive_tagline">藏于幕后，依然属于你。</string>
+    <string name="archive_all_items">全部项目</string>
+    <string name="archive_recently_archived">最近归档</string>
+    <string name="archive_empty_subtitle">已归档的项目会安安静静离开主信息流，直到您主动恢复它们。</string>
+    <string name="archive_restore_short">恢复</string>
+    <string name="archive_item_subtitle_format">%1$s · %2$s</string>
+    <string name="detail_note_content">笔记正文</string>
+    <string name="detail_transcription">语音转录</string>
+    <string name="detail_description">描述</string>
+    <string name="detail_content">内容</string>
+    <string name="detail_external_link_title">在浏览器中打开？</string>
+    <string name="detail_external_link_message">此链接将在您的默认浏览器中打开。</string>
+    <string name="detail_clipboard_content">Cobalt 内容</string>
+    <string name="note_action_find">在笔记中查找</string>
+    <string name="note_action_find_hint">搜索当前笔记正文</string>
+    <string name="note_action_outline_hint">跳转至指定标题</string>
+    <string name="note_action_markdown">Markdown 视图</string>
+    <string name="note_action_markdown_off">关闭 · 纯文本模式</string>
+    <string name="note_action_markdown_on">开启 · 渲染 Markdown 格式</string>
+    <string name="note_action_undo">撤销上次编辑</string>
+    <string name="note_action_undo_hint">恢复到上一个版本</string>
+    <string name="note_action_undo_unavailable">没有更早的版本</string>
+    <string name="note_action_redo">重做编辑</string>
+    <string name="note_action_redo_hint">重新应用被撤销的更改</string>
+    <string name="note_action_redo_unavailable">没有更新的版本</string>
+    <string name="note_action_export">导出 Markdown</string>
+    <string name="note_action_export_hint">保存为 .md 文件</string>
+    <string name="note_action_share_hint">发送到其他应用</string>
+    <string name="note_action_delete_undo">您有 %1$d 秒时间撤销。</string>
+    <string name="note_action_heading_level">%1$d 级标题</string>
+    <string name="capture_guide_any_app">任意应用</string>
+    <string name="capture_guide_share">分享</string>
+    <string name="capture_guide_tap_share">点击分享</string>
+    <string name="capture_guide_tap_share_hint">在其他应用中点击“分享”按钮。</string>
+    <string name="capture_guide_choose_cobalt">选择 Cobalt</string>
+    <string name="capture_guide_choose_cobalt_hint">选择 Cobalt 即可快速保存该项目。</string>
+    <string name="release_history_refresh_hint">点击刷新以加载已发布的版本列表。</string>
+    <string name="release_history_checked">版本检查时间：%1$s</string>
+    <string name="release_checked_today">今日 %1$s 已检查</string>
+    <string name="release_installed_version">v%1$s (%2$d)</string>
+    <string name="release_update_available">有可用新版本 %1$s</string>
+    <string name="release_check_in_progress">正在检查更新…</string>
+    <string name="release_not_checked">尚未检查更新</string>
+    <string name="release_upcoming">即将发布</string>
+    <string name="release_version">v%1$s</string>
+    <string name="release_collapse_notes">收起更新说明</string>
+    <string name="release_expand_notes">展开更新说明</string>
+    <string name="media_status_plan_to_read">想读</string>
+    <string name="media_status_reading">在读</string>
+    <string name="media_status_updated">状态已更新为“%1$s”</string>
+    <string name="folders_ocr_excerpt">OCR：%1$s…</string>
+    <string name="media_type_generic">媒体</string>
+    <string name="capture_media_no_results">未找到“%1$s”的相关结果</string>
+    <string name="capture_media_year_type">%1$s • %2$s</string>
+    <string name="capture_title_character_count">%1$d/%2$d</string>
+    <string name="ocr_capture_select_region">请框选要识别文字或链接的区域。</string>
+    <string name="ocr_capture_error_title">识别遇到问题</string>
+    <string name="ocr_capture_title">文字捕获</string>
+    <string name="ocr_capture_edit_text">编辑文字</string>
+    <string name="ocr_capture_preview">预览</string>
+    <string name="ocr_capture_no_links_selected">未选择链接</string>
+    <string name="ocr_capture_links_count">链接（%1$d）</string>
+    <plurals name="ocr_capture_save_links">
+        <item quantity="other">保存 %1$d 条链接</item>
+    </plurals>
+    <string name="home_copy_no_videos_found">未找到视频</string>
+    <string name="home_copy_there_are_no_saved_videos_matching_this_view">当前视图下没有已保存的视频。</string>
+    <string name="home_copy_no_images_found">未找到图片</string>
+    <string name="home_copy_there_are_no_saved_images_matching_this_view">当前视图下没有已保存的图片。</string>
+    <string name="home_copy_no_links_found">未找到链接</string>
+    <string name="home_copy_there_are_no_saved_links_matching_this_view">当前视图下没有已保存的链接。</string>
+    <string name="home_copy_no_notes_found">未找到笔记</string>
+    <string name="home_copy_there_are_no_saved_notes_matching_this_view">当前视图下没有已保存的笔记。</string>
+    <string name="home_copy_no_audio_found">未找到音频</string>
+    <string name="home_copy_there_are_no_saved_audio_clips_matching_this">当前视图下没有已保存的音频片段。</string>
+    <string name="home_copy_no_code_found">未找到代码</string>
+    <string name="home_copy_there_are_no_saved_code_snippets_matching_this">当前视图下没有已保存的代码片段。</string>
+    <string name="home_copy_archive_is_empty">归档为空</string>
+    <string name="home_copy_there_are_no_archived_items_matching_this_view">当前视图下没有已归档的项目。</string>
+    <string name="home_copy_there_are_no_saved_items_matching_this_view">当前视图下没有已保存的项目。</string>
+    <string name="home_copy_deselect_all">取消全选</string>
+    <string name="home_copy_select_all">全选</string>
+    <string name="home_copy_switch_to_grid_view">切换为网格视图</string>
+    <string name="home_copy_switch_to_list_view">切换为列表视图</string>
+    <string name="home_copy_empty_folder">“%1$s”中暂无项目</string>
+    <plurals name="heatmap_captures">
+        <item quantity="other">%1$d 次捕获</item>
+    </plurals>
+    <string name="heatmap_current_streak">🔥 连续 %1$d 天</string>
+    <string name="heatmap_best_streak">最佳：%1$d 天</string>
+    <string name="heatmap_monday">一</string>
+    <string name="heatmap_wednesday">三</string>
+    <string name="heatmap_friday">五</string>
+    <string name="archive_restore_action">从归档恢复</string>
+    <string name="archive_move_action">移入归档</string>
+    <string name="folder_hide_details">隐藏详情</string>
+    <string name="folder_show_details">查看详情</string>
+    <string name="note_editor_export_memory">内存不足无法导出，请关闭其他应用后重试。</string>
+    <string name="note_editor_export_editor_changed">编辑器状态已改变，请重新开始导出。</string>
+    <string name="note_editor_export_incomplete">导出失败。您的笔记安全保留，导出的文件可能不完整。</string>
+    <string name="note_editor_export_note_changed">所选笔记已发生更改，请重新导出。</string>
+    <string name="note_editor_checkbox_preview_changed">预览内容已发生变化，请重试勾选复选框。</string>
+    <string name="note_editor_search_limit">搜索词最多支持 %1$d 个字符。</string>
+    <string name="note_editor_replacement_limit">替换文本最多支持 %1$,d 个字符。</string>
+    <string name="trailer_play">播放预告片</string>
+    <string name="trailer_pause">暂停预告片</string>
+    <string name="trailer_playing">正在播放预告片</string>
+    <string name="trailer_paused">预告片已暂停</string>
+    <string name="trailer_removed">此预告片已被移除或设为私密。</string>
+    <string name="trailer_restricted">视频提供方限制了此预告片的嵌入式播放。</string>
+    <string name="trailer_verification">YouTube 无法验证播放器，请重试加载预告片。</string>
+    <string name="trailer_failed">无法播放此预告片，请检查网络后重试。</string>
+    <string name="trailer_stopped">视频播放器已停止，请重试加载预告片。</string>
+    <string name="trailer_timeout">预告片加载超时，请检查网络后重试。</string>
+    <string name="survey_ui_close_survey">关闭问卷</string>
+    <string name="survey_ui_your_experience">您的体验</string>
+    <string name="survey_ui_your_ideas">您的想法</string>
+    <string name="survey_ui_how_s_cobalt_been_for_you">Cobalt 用起来怎么样？</string>
+    <string name="survey_ui_slide_from_1_to_10_or_leave_it_blank">请在 1 到 10 分之间滑动评分，或留空。</string>
+    <string name="survey_ui_very_poorly">非常差</string>
+    <string name="survey_ui_very_well">非常好</string>
+    <string name="survey_ui_what_have_you_been_using">您经常使用哪些功能？</string>
+    <string name="survey_ui_pick_as_many_as_you_like">可多选。</string>
+    <string name="survey_ui_how_did_the_update_go">本次更新体验如何？</string>
+    <string name="survey_ui_new_here_that_s_an_option_too">刚安装使用？也可以选择对应项。</string>
+    <string name="survey_ui_what_should_we_polish_next">您最希望接下来打磨哪一项？</string>
+    <string name="survey_ui_choose_one_existing_area">请选择一个现有功能模块。</string>
+    <string name="survey_ui_anything_we_should_know">还有什么想告诉我们的吗？</string>
+    <string name="survey_ui_what_happened_and_what_did_you_expect">实际发生了什么，您期望的是怎样的？</string>
+    <string name="survey_ui_would_you_recommend_cobalt">您愿意向他人推荐 Cobalt 吗？</string>
+    <string name="survey_ui_optional_leave_it_blank_if_it_s_too_early">选填 · 若还不好说可留空。</string>
+    <string name="survey_ui_not_likely">不太可能</string>
+    <string name="survey_ui_very_likely">非常愿意</string>
+    <string name="survey_ui_hide_email_preview">隐藏邮件预览</string>
+    <string name="survey_ui_preview_email">预览邮件内容</string>
+    <string name="survey_ui_copied">已复制</string>
+    <string name="survey_ui_copy_response">复制回答</string>
+    <string name="survey_ui_previous_step">上一步</string>
+    <string name="survey_ui_next_your_ideas">下一步 · 您的想法</string>
+    <string name="survey_ui_send_via_email">通过邮件发送</string>
+    <string name="survey_ui_email_ready">请在邮件应用中点击发送以完成提交。</string>
+    <string name="survey_ui_email_unavailable">无法打开邮件应用，请在下方复制您的回答。</string>
+    <string name="survey_ui_clipboard_label">Cobalt 体验问卷</string>
+    <string name="survey_choice_notes">笔记</string>
+    <string name="survey_choice_links">链接</string>
+    <string name="survey_choice_images_media">图片与媒体</string>
+    <string name="survey_choice_folders_search">文件夹与搜索</string>
+    <string name="survey_choice_movies_tv">电影与剧集</string>
+    <string name="survey_choice_sharing">分享</string>
+    <string name="survey_choice_saved_history">历史版本</string>
+    <string name="survey_choice_dock_ocr">侧边栏与 OCR</string>
+    <string name="survey_choice_widgets">桌面小组件</string>
+    <string name="survey_choice_appearance">外观</string>
+    <string name="survey_choice_reminders">回顾提醒</string>
+    <string name="survey_choice_editing_saving">编辑与保存</string>
+    <string name="survey_choice_finding_things">查找内容</string>
+    <string name="survey_choice_storage_updates">存储与更新</string>
+    <string name="survey_choice_look_readability">界面观感与可读性</string>
+    <string name="survey_choice_speed_stability">流畅度与稳定性</string>
+    <string name="survey_choice_no_problems_noticed">未发现任何问题</string>
+    <string name="survey_choice_something_changed">有些地方表现变了</string>
+    <string name="survey_choice_migration_trouble">数据迁移遇到问题</string>
+    <string name="survey_choice_not_sure">不太确定</string>
+    <string name="survey_choice_i_haven_t_upgraded">我还没有升级</string>
+    <string name="folder_name_duplicate">已存在同名文件夹</string>
+    <string name="folder_name_too_long">名称最多 50 个字符。</string>
+    <string name="folder_create_action">创建</string>
+    <string name="media_search_start_hint">输入电影、剧集或动漫名称。</string>
+    <string name="media_search_no_results_hint">无搜索结果。如需搜索电影和剧集，请在设置中添加 TMDb 密钥。</string>
+    <string name="media_search_in_trash">在回收站中</string>
+    <string name="media_search_in_library">已保存</string>
+    <string name="fab_copy_more_actions">更多操作</string>
+    <string name="fab_copy_media">电影 / 动漫</string>
+    <string name="fab_copy_new_folder">新建文件夹</string>
+    <string name="fab_copy_add">添加到 Cobalt</string>
+    <string name="fab_copy_add_options">添加选项</string>
+    <string name="fab_copy_choose_action">选择一个操作</string>
+    <string name="fab_copy_save_continue">保存草稿并打开编辑器</string>
+    <string name="fab_copy_pasted_saved">文本已保存，请在编辑器中继续。</string>
+    <string name="fab_copy_resume_hint">在编辑器中继续您保存的草稿。</string>
+    <string name="fab_copy_continue_editing">继续编辑</string>
+    <string name="fab_copy_resume">继续草稿</string>
+    <string name="editor_action_add_row_below">在下方插入行</string>
+    <string name="editor_action_heading_1">一级标题</string>
+    <string name="editor_action_italic">斜体</string>
+    <string name="editor_action_align_column_left">列左对齐</string>
+    <string name="editor_action_checklist">待办清单</string>
+    <string name="editor_action_insert_table">插入表格</string>
+    <string name="editor_action_align_column_right">列右对齐</string>
+    <string name="editor_action_code_block">代码块</string>
+    <string name="editor_action_add_column_right">在右侧插入列</string>
+    <string name="editor_action_bulleted_list">无序列表</string>
+    <string name="editor_action_link">链接</string>
+    <string name="editor_action_select_all">全选</string>
+    <string name="editor_action_numbered_list">有序列表</string>
+    <string name="editor_action_inline_code">行内代码</string>
+    <string name="editor_action_heading_3">三级标题</string>
+    <string name="editor_action_remove_row">删除当前行</string>
+    <string name="editor_action_next_cell">下一单元格</string>
+    <string name="editor_action_copy">复制</string>
+    <string name="editor_action_align_column_center">列居中对齐</string>
+    <string name="editor_action_quote">引用</string>
+    <string name="editor_action_heading_2">二级标题</string>
+    <string name="editor_action_cut">剪切</string>
+    <string name="editor_action_remove_column">删除当前列</string>
+    <string name="editor_action_paste">粘贴</string>
+    <string name="editor_action_more">更多</string>
+    <string name="editor_action_bold">粗体</string>
+    <string name="editor_action_strikethrough">删除线</string>
+    <string name="editor_table_rows">行数</string>
+    <string name="editor_table_columns">列数</string>
+    <string name="editor_table_note_changed">笔记已发生变化，请重试表格操作。</string>
+    <string name="editor_table_failed">无法完成表格操作，您的文字保持不变。</string>
+    <string name="editor_action_unavailable">此操作不可用，您的文字保持不变。</string>
+    <string name="folder_name_character_count">%1$d/%2$d</string>
+    <string name="release_version_date">v%1$s • %2$s</string>
+    <plurals name="search_result_count">
+        <item quantity="other">%1$d 条结果</item>
+    </plurals>
+    <plurals name="faq_question_count">
+        <item quantity="other">已解答 %1$d 个问题</item>
+    </plurals>
+    <string name="home_selected_count">已选择 %1$d 项</string>
+    <string name="search_yesterday">昨天</string>
+    <string name="search_sort_best_match">最佳匹配</string>
+    <string name="search_sort_alphabetical">A–Z</string>
+    <string name="home_folder_item_total">“%2$s”中共有 %1$d 项</string>
+    <plurals name="home_capture_total">
+        <item quantity="other">%1$d 个已保存项目</item>
+    </plurals>
+    <string name="audio_playback_speed">%1$sx</string>
+    <string name="media_rating_out_of_ten">%1$.1f / 10</string>
+    <string name="media_rating_star">★ %1$.1f</string>
+    <string name="media_rating_search_star">⭐ %1$.1f</string>
+    <string name="widget_copy_save">保存小组件</string>
+    <string name="widget_copy_add_another">添加另一个口袋文件夹</string>
+    <string name="widget_copy_add_home">添加到主屏幕</string>
+    <string name="widget_copy_save_hint">点击保存以应用您的选择。</string>
+    <string name="widget_copy_placement_hint">请在桌面弹窗中确认放置。</string>
+    <string name="widget_copy_no_folders">先创建一个文件夹，再添加第一个口袋文件夹。</string>
+    <string name="widget_copy_no_matching_folders">没有匹配的文件夹。</string>
+    <string name="widget_copy_screening_preview">影单推荐卡片预览</string>
+    <string name="capture_paste_link_domain">粘贴来自 %1$s 的链接</string>
+    <string name="media_provider_stream">在线观看</string>
+    <string name="media_provider_buy">购买</string>
+    <string name="media_provider_rent">租借</string>
+    <string name="media_provider_ads">免费含广告观看</string>
+    <string name="audio_record_stop">停止录音</string>
+    <string name="audio_record_start">开始录音</string>
+    <string name="playback_pause">暂停</string>
+    <string name="playback_play">播放</string>
+    <string name="playback_unmute">取消静音</string>
+    <string name="playback_mute">静音</string>
+    <string name="disclosure_collapse">收起</string>
+    <string name="disclosure_expand">展开</string>
+    <string name="editor_mode_edit">编辑模式</string>
+    <string name="editor_mode_preview">预览模式</string>
+    <string name="editor_toggle_edit">编辑</string>
+    <string name="editor_toggle_preview">预览</string>
+    <string name="capture_select_image">选择图片</string>
+    <string name="capture_select_video">选择视频</string>
+    <string name="capture_extracted_text">提取的文本</string>
+    <string name="capture_notes_description">笔记 / 描述</string>
+    <string name="folder_no_transcription">暂无转录文本。</string>
+    <string name="about_offline_first_badge" formatted="false">100% 离线优先</string>
+    <string name="media_hub_no_filter_matches">当前筛选条件下没有匹配的影视项目。</string>
+    <string name="media_hub_empty_help">您的影视收藏库还是空的，快搜索并保存电影、剧集、动漫和漫画吧。</string>
+    <string name="note_outline_count_capped">已找到 %1$d+ 个标题</string>
+    <plurals name="note_outline_count">
+        <item quantity="other">已找到 %1$d 个标题</item>
+    </plurals>
+    <string name="capture_category_image">图片</string>
+    <string name="fab_capture_voice">语音</string>
+    <string name="fab_capture_more">更多</string>
+    <string name="capture_category_video">视频</string>
+    <string name="widget_folder_choose">选择</string>
+    <string name="widget_folder_change">更改</string>
+    <string name="folder_color_coral_rose">珊瑚玫瑰</string>
+    <string name="folder_color_peach_sun">蜜桃暖阳</string>
+    <string name="folder_color_soft_gold">柔和流金</string>
+    <string name="folder_color_emerald_sage">翡翠鼠尾草</string>
+    <string name="folder_color_minty_teal">薄荷青蓝</string>
+    <string name="folder_color_ice_blue">冰川浅蓝</string>
+    <string name="folder_color_royal_indigo">皇家靛蓝</string>
+    <string name="folder_color_lavender_dream">薰衣草紫</string>
+    <string name="folder_color_crimson_berry">绯红浆果</string>
+    <string name="folder_color_slate_silver">板岩银灰</string>
+    <string name="folder_color_flamingo_pink">火烈鸟粉</string>
+    <string name="folder_color_terra_cotta">陶土赤褐</string>
+    <string name="folder_color_golden_silk">金丝绸</string>
+    <string name="folder_color_matcha_green">抹茶青绿</string>
+    <string name="folder_color_ocean_mist">海雾浅青</string>
+    <string name="folder_color_crystal_cyan">水晶青</string>
+    <string name="folder_color_twilight_blue">暮光蓝</string>
+    <string name="folder_color_periwinkle_sky">长春花天蓝</string>
+    <string name="folder_color_cocoa_bean">可可豆棕</string>
+    <string name="folder_color_desert_sand">沙漠浅金</string>
+    <string name="reminder_time_title">提醒时间</string>
+    <string name="reminder_time_help">选择每日提醒时间，Android 系统可能会略微延迟送达。</string>
+    <string name="reminder_time_hour">小时</string>
+    <string name="reminder_time_minute">分钟</string>
+    <string name="reminder_time_period_short">上午 / 下午</string>
+    <string name="reminder_time_period">上午或下午</string>
+    <string name="reminder_time_previous_hour">上一小时</string>
+    <string name="reminder_time_next_hour">下一小时</string>
+    <string name="reminder_time_previous_minute">上一分钟</string>
+    <string name="reminder_time_next_minute">下一分钟</string>
+    <string name="reminder_time_previous_period">切换至上午/下午</string>
+    <string name="reminder_time_next_period">切换至上午/下午</string>
+    <string name="media_search_source_unavailable">%1$s 暂不可用，正在显示已保存作品及其他数据源结果。请检查设置或重试。</string>
+    <string name="support_topic_getting_started">快速上手</string>
+    <string name="support_topic_ai_ocr">AI 与视觉 OCR</string>
+    <string name="support_topic_sync">隐私与存储</string>
+    <string name="support_topic_voice">语音与音频</string>
+    <string name="support_topic_widgets">小组件与界面</string>
+    <string name="support_faq_capture_question">如何将内容捕获并保存到 Cobalt？</string>
+    <string name="support_faq_capture_answer">您可以通过三种方式保存项目：点击右下角悬浮操作按钮（+）、在任意应用中通过 Android 系统“分享”菜单直接分享文字/链接/图片到 Cobalt，或从屏幕边缘向内滑动打开 Cobalt 侧边栏。</string>
+    <string name="support_faq_organize_question">Cobalt 如何整理我保存的项目？</string>
+    <string name="support_faq_organize_answer">系统会自动将项目归类为笔记、链接、图片、视频、音频、代码和影音。您还可以创建带颜色图标的自定义文件夹，将同一项目同时归入多个文件夹，并把常用文件夹置顶在文件夹页面顶部。</string>
+    <string name="support_faq_side_dock_question">什么是悬浮侧边栏？</string>
+    <string name="support_faq_side_dock_answer">侧边栏是一个常驻屏幕边缘的悬浮手柄，可在任意应用上方打开。向内滑出后，您无需离开当前应用即可快速记笔记、查看最近项目、启动屏幕 OCR 或收藏链接。</string>
+    <string name="support_faq_vision_ocr_question">Gemini AI 视觉 OCR 是如何工作的？</string>
+    <string name="support_faq_vision_ocr_answer">当您使用 OCR 工具框选屏幕区域时，裁剪后的图像会发送至 Google Gemini API（或您配置的兼容 AI 模型）以提取文字、Markdown 结构及超链接。此功能需要联网并配置您自己的 API 密钥。</string>
+    <string name="support_faq_gemini_settings_question">如何配置我的 Gemini API 密钥和模型？</string>
+    <string name="support_faq_gemini_settings_answer">打开“设置 → AI 模型”，粘贴您在 Google AI Studio（aistudio.google.com）申请的 API 密钥。您可以分别为图像识图与语音备忘录转录选择偏好的模型，也可以自定义 OCR 提示词指令。</string>
+    <string name="support_faq_media_search_question">影音中心搜索是如何工作的？</string>
+    <string name="support_faq_media_search_answer">“影音”页面通过 TMDb 和 Jikan Anime API 搜索影片并自动填充海报、评分、上映日期、观看平台与剧情简介。动漫搜索无需密钥即可使用，电影与剧集搜索可在“设置 → 媒体与账号”中配置个人 TMDb API 密钥。</string>
+    <string name="support_faq_local_data_question">我的数据是保存在本地还是远程服务器上？</string>
+    <string name="support_faq_local_data_answer">Cobalt 坚持离线优先。您的所有笔记、文件夹和提取内容都存储在设备本地的 SQLite Room 数据库与私有存储中。Cobalt 不收集任何遥测或统计数据；可选的联网功能均已在 NETWORK.md 中明确说明。</string>
+    <string name="support_faq_offline_question">不配置 API 密钥可以完全离线使用 Cobalt 吗？</string>
+    <string name="support_faq_offline_answer">完全可以！您无需任何外部账号或 API 密钥，即可离线撰写富格式 Markdown 笔记、保存网址、整理自定义文件夹、附加图片视频并播放本地语音录音。</string>
+    <string name="support_faq_voice_transcription_question">语音录音与音频转录是如何工作的？</string>
+    <string name="support_faq_voice_transcription_answer">您可以在添加菜单中使用录音功能录制语音备忘录，音频文件会保存在本地设备。配置了支持音频的 AI 服务商密钥后，Cobalt 可将语音转录为结构化 Markdown 笔记。</string>
+    <string name="support_faq_audio_controls_question">音频播放器支持哪些控制功能？</string>
+    <string name="support_faq_audio_controls_answer">内置音频播放器支持播放、暂停、倍速调节、进度条拖拽定位，以及一键复制或分享转录后的笔记内容。</string>
+    <string name="support_faq_widgets_question">如何添加桌面小组件？</string>
+    <string name="support_faq_widgets_answer">长按手机主屏幕空白处，进入“小组件”，找到 Cobalt，即可放置“口袋文件夹”或“影单推荐卡片”等桌面小组件。</string>
+    <string name="support_faq_customize_question">可以自定义动画、触感反馈和主题外观吗？</string>
+    <string name="support_faq_customize_answer">可以！在“设置 → 外观”中，您可以选择跟随系统、浅色、深色或动态壁纸取色主题；还可以精细调整毛玻璃/液态玻璃模糊效果、触感反馈、阅读字体排版，以及侧边栏的弹簧刚度与阻尼参数。</string>
+    <string name="editor_action_undo">撤销</string>
+    <string name="editor_action_redo">重做</string>
+    <string name="capture_content_link">网址 / 链接</string>
+    <string name="capture_content_code">代码片段源码</string>
+    <string name="capture_content_audio">语音备忘录</string>
+    <string name="capture_content_note">笔记内容</string>
+    <string name="capture_code_placeholder">编写或粘贴源代码…</string>
+    <string name="media_unavailable_compact">媒体不可用</string>
+    <string name="media_unavailable_saved_location">媒体文件在原保存位置已不可用。</string>
+    <string name="rating_source_imdb">IMDb</string>
+    <string name="rating_source_rotten_tomatoes">烂番茄专业评分</string>
+    <string name="rating_source_popcornmeter">爆米花观众评分</string>
+    <string name="capture_add_image">添加图片</string>
+    <string name="capture_add_more_images">继续添加</string>
+    <string name="capture_no_images_title">尚未添加图片</string>
+    <string name="capture_no_images_subtitle">轻触“添加图片”以选择一张或多张照片</string>
+    <string name="capture_image_description_label">图片描述</string>
+    <string name="capture_image_description_numbered">第 %1$d 张图片描述</string>
+    <string name="capture_image_description_placeholder">为这张图片添加说明或备注…</string>
+    <string name="capture_image_cover_badge">封面</string>
+    <string name="capture_a11y_remove_image">移除图片</string>
+    <string name="detail_images_count">图片 · %1$d</string>
+    <string name="detail_gallery_carousel">画廊轮播</string>
+    <string name="detail_gallery_grid">网格拼图</string>
+    <string name="detail_read_more">展开全文</string>
+    <string name="detail_show_less">收起</string>
+    <string name="capture_add_caption_short">添加说明</string>
+    <string name="capture_set_as_cover">设为封面</string>
+    <string name="capture_image_counter">第 %1$d / %2$d 张</string>
+    <string name="capture_previous">上一张</string>
+    <string name="capture_next">下一张</string>
+    <string name="capture_done">完成</string>
+    <string name="capture_tap_tile_hint">轻触照片可添加说明，长按拖拽可调整顺序</string>
+    <string name="in_app_trailer_player_a11y_fullscreen">全屏播放预告片</string>
+</resources>
