@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="trash_title">回收站</string>
+    <string name="trash_retention">已删除项目可保留恢复 %1$d 天</string>
+    <string name="trash_off">回收站已关闭</string>
+    <string name="trash_updated">回收站已更新</string>
+    <string name="trash_empty">清空回收站</string>
+    <string name="trash_settings">删除设置</string>
+    <string name="trash_use">启用回收站</string>
+    <string name="trash_on_hint">已删除项目将保留 %1$d 天。</string>
+    <string name="trash_off_hint">新删除的项目将跳过回收站。</string>
+    <string name="trash_enabled">回收站已开启</string>
+    <string name="trash_items">已删除项目</string>
+    <string name="trash_is_empty">回收站为空</string>
+    <string name="trash_zero_items">0 项</string>
+    <string name="trash_empty_hint">可恢复的已删除项目会显示在这里。</string>
+    <string name="trash_deleting">正在删除…</string>
+    <string name="trash_expired">待清除</string>
+    <string name="trash_actions">回收站操作</string>
+    <string name="trash_restore">恢复</string>
+    <string name="trash_restored">项目已恢复</string>
+    <string name="trash_delete">永久删除</string>
+    <string name="trash_space_hint">立即清空回收站以释放空间。</string>
+    <string name="trash_turn_off_title">关闭回收站？</string>
+    <string name="trash_turn_off_body">新删除的项目将跳过回收站，您有 %1$d 秒时间撤销。已在回收站中的项目将保留其原有过期时间。</string>
+    <string name="trash_turn_off">关闭</string>
+    <string name="trash_disabled">回收站已关闭</string>
+    <string name="trash_cancel">@string/common_cancel</string>
+    <string name="trash_delete_title">永久删除？</string>
+    <string name="trash_delete_body">您将永久失去此项目、其保存的历史版本和恢复文件。此操作无法撤销。</string>
+    <string name="trash_deleted">项目已永久删除</string>
+    <string name="trash_empty_title">清空回收站？</string>
+    <string name="trash_action_failed">未能完成操作。请刷新回收站后重试，中断的删除会自动继续。</string>
+    <string name="trash_expire_failed">无法清理过期项目，请尝试“永久删除”。</string>
+    <string name="trash_load_failed">无法加载回收站。您的文件仍然安全，请重新打开回收站重试。</string>
+    <string name="trash_size_and_status">%1$s · %2$s</string>
+    <plurals name="trash_days_remaining">
+        <item quantity="other">剩余 %1$d 天</item>
+    </plurals>
+    <plurals name="trash_empty_body">
+        <item quantity="other">永久删除 %1$d 个项目及其保存的版本和恢复文件？此操作无法撤销。</item>
+    </plurals>
+    <plurals name="trash_deleted_count">
+        <item quantity="other">已永久删除 %1$d 项</item>
+    </plurals>
+    <string name="trash_move">移至回收站</string>
+    <string name="trash_move_one_body">您可以在 %1$d 天内从回收站恢复此项目，或提前将其永久删除。</string>
+    <string name="trash_move_many_body">您可以在 %1$d 天内从回收站恢复这些项目，或提前将它们永久删除。</string>
+    <string name="trash_delete_one_body">回收站已关闭，您有 %1$d 秒时间撤销。之后此项目及其保存的版本和恢复文件将被彻底删除。</string>
+    <string name="trash_delete_many_body">回收站已关闭，您有 %1$d 秒时间撤销。之后这些项目及其保存的版本和恢复文件将被彻底删除。</string>
+    <string name="delete_feedback_trashed">已移至回收站</string>
+    <string name="delete_feedback_deleted">项目已删除</string>
+    <string name="trash_empty_off_title">回收站已关闭</string>
+    <string name="trash_empty_off_subtitle">开启后，已删除项目将保留 %1$d 天。</string>
+    <string name="trash_empty_quip_1">没有等待删除的内容。</string>
+    <string name="trash_empty_quip_2">这里没有已删除的项目。</string>
+    <string name="trash_empty_quip_3">已删除的项目会在这里保留 %1$d 天。</string>
+    <string name="trash_empty_quip_4">Buddy 检查了回收站，还是空的。</string>
+    <string name="trash_buddy_a11y">可交互的空回收站吉祥物，轻触可弹跳。</string>
+</resources>

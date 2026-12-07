@@ -1517,4 +1517,5 @@
     <string name="capture_next">Next</string>
     <string name="capture_done">Done</string>
     <string name="capture_tap_tile_hint">Tap a photo to add caption, hold &amp; drag to reorder</string>
+    <string name="in_app_trailer_player_a11y_fullscreen">Fullscreen trailer</string>
 </resources>

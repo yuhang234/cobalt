@@ -431,10 +431,11 @@ fun SideDockContent(
         if (dockSaving || content.isEmpty()) return
         pendingDockNote = content
         dockSaving = true
+        val fallbackTitle = context.getString(R.string.shortcut_quick_note_short)
         coroutineScope.launch {
             try {
                 kotlinx.coroutines.withContext(Dispatchers.IO) {
-                    val title = content.take(200).lineSequence().firstOrNull { it.isNotBlank() }?.trim()?.take(40) ?: "Quick Note"
+                    val title = content.take(200).lineSequence().firstOrNull { it.isNotBlank() }?.trim()?.take(40) ?: fallbackTitle
                     repository.saveItem(SavedItem(title = title, content = content, type = SavedItemType.TEXT))
                 }
                 pendingDockNote = null

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="folio_widget_name">口袋文件夹</string>
+    <string name="folio_widget_description">展示选定的 Cobalt 文件夹，随时打开其中的两个已保存项目。</string>
+    <string name="folio_widget_pinned_folder">已固定文件夹</string>
+    <string name="folio_widget_folder_removed">文件夹已移除</string>
+    <string name="folio_widget_choose_folder">选择文件夹</string>
+    <string name="folio_widget_choose_in_app">在 Cobalt 中选择文件夹</string>
+    <string name="folio_widget_empty_folder">暂无已保存项目</string>
+    <string name="folio_widget_customize">轻触以设置口袋文件夹。</string>
+    <string name="folio_widget_add_items">向此文件夹保存一个项目。</string>
+    <string name="folio_widget_scroll_for_more">滚动查看更多，轻触项目即可打开。</string>
+    <string name="folio_widget_open_item">轻触项目即可打开。</string>
+    <string name="folio_widget_preview">口袋文件夹 · 轻触以选择文件夹</string>
+    <string name="folio_widget_choose_for_widget">为口袋文件夹选择一个文件夹</string>
+    <string name="folio_widget_add_note">向“%1$s”添加笔记</string>
+    <plurals name="folio_widget_open_summary">
+        <item quantity="other">打开“%1$s”，共 %2$d 项</item>
+    </plurals>
+    <string name="folio_widget_saved_preview">已保存预览。轻触打开 Cobalt。</string>
+    <string name="folio_widget_refresh">打开 Cobalt 以刷新口袋文件夹。</string>
+    <string name="folio_widget_open_folder">打开文件夹</string>
+    <string name="folio_item_order">项目排序</string>
+    <string name="folio_order_updated">最近更新</string>
+    <string name="folio_order_newest">最新保存</string>
+    <string name="folio_order_oldest">最早保存</string>
+    <string name="folio_customize_title">自定义</string>
+    <string name="folio_customize_help">为此口袋文件夹选择文件夹、颜色和排序方式。轻触项目即可打开。</string>
+    <string name="folio_pager">第 %1$d/%2$d 个口袋文件夹 · 左右滑动切换</string>
+    <string name="folio_removed_folder">“%1$s”已被移除，请选择其他文件夹。</string>
+    <string name="folio_choose_folder_help">选择要显示的文件夹</string>
+    <string name="folio_color">文件夹颜色</string>
+    <string name="folio_gold">鎏金色</string>
+    <string name="folio_color_help">为此口袋文件夹选择颜色。</string>
+    <string name="folio_order_help">选择优先显示的前两个项目</string>
+    <string name="folio_preview_description">口袋文件夹预览</string>
+    <plurals name="folio_preview_folder">
+        <item quantity="other">口袋文件夹预览：%1$s，共 %2$d 项。</item>
+    </plurals>
+</resources>
